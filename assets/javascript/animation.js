@@ -44,11 +44,8 @@ document.addEventListener("DOMContentLoaded", function () {
     window.addEventListener("load", function () {
         if (dateFooter && dateFooter.textContent === "") {
             const documentLang = document.documentElement.lang || "en";
-            const formatter = new Intl.DateTimeFormat(documentLang, {
-                month: "long",
-                year: "numeric"
-            });
-            dateFooter.textContent = formatter.format(new Date()).toLocaleUpperCase();
+            const formatter = new Intl.DateTimeFormat(documentLang, { year: "numeric" });
+            dateFooter.textContent = formatter.format(new Date());
         }
     });
 

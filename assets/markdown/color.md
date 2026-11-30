@@ -2,7 +2,7 @@
 
 ## 🇺🇸 English version
 
-### Color palette used for the SCSS part 🎨
+### Color palette used for the CSS part 🎨
 
 #### Main colors
 
@@ -12,13 +12,13 @@
 
 #### Secondary colors
 
-- **Pressed link color, after clicking** : `#FFC49B` (Bright peach)
+- **Pressed link color, after clicking** : `#FFC49D` (Bright peach)
 - **Link color** : `#FFEFD3` (Light beige)
 
 #### Button colors
 
 - **Button background color** : `#FFEFD3` (Light beige)
-- **Button text color** : `#2F2D2E` (Graphite)
+- **Button text color** : `#252422` (Graphite)
 
 #### Accentuation colors
 
@@ -26,7 +26,7 @@
 
 ## 🇫🇷 Version française
 
-### Palette de couleurs utilisée pour la partie SCSS 🎨
+### Palette de couleurs utilisée pour la partie CSS 🎨
 
 #### Palette principale
 
@@ -36,13 +36,13 @@
 
 #### Palette secondaire
 
-- **Couleur des liens appuyés, après avoir cliqué** : `#FFC49B` (Pêche brillant)
+- **Couleur des liens appuyés, après avoir cliqué** : `#FFC49D` (Pêche brillant)
 - **Couleur des liens** : `#FFEFD3` (Beige clair)
 
 #### Palette des boutons
 
 - **Couleur des fonds de boutons** : `#FFEFD3` (Beige clair)
-- **Couleur des textes de boutons** : `#2F2D2E` (Graphite)
+- **Couleur des textes de boutons** : `#252422` (Graphite)
 
 #### Palette d'accentuation
 

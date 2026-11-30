@@ -1,4 +1,4 @@
-import { getBestMove, getMoveByDifficulty, verifyWinIA } from "./IA_Player.js?v=3.4.0";
+import { getMoveByDifficulty, verifyWinIA } from "./IA_Player.js?v=3.4.1";
 
 document.addEventListener('DOMContentLoaded', () => {
     const cells = document.querySelectorAll(".cell");
@@ -48,6 +48,7 @@ document.addEventListener('DOMContentLoaded', () => {
             cell.style.backgroundColor = "";
             cell.style.color = "";
             cell.style.pointerEvents = "auto";
+            cell.removeAttribute("aria-disabled");
             cell.setAttribute("aria-label", "Empty cell, row " + (Math.floor(cell.getAttribute("data-cell") / 3) + 1) + ", column " + (cell.getAttribute("data-cell") % 3 + 1));
         });
     }
@@ -57,8 +58,12 @@ document.addEventListener('DOMContentLoaded', () => {
         winsInfos.textContent = message;
         winsInfos.style.transform = "translateX(0%)";
         winsInfos.style.opacity = 1;
+        playerSymbolText.style.transform = 'translateX(200%)';
+        playerSymbolText.style.opacity = 0;
+        playerSymbolText.textContent = '';
         cells.forEach((cell) => {
-            cell.disabled = true;
+            if (cell.getAttribute("aria-disabled") === "true") return;
+            cell.setAttribute("aria-disabled", "true");
             cell.style.pointerEvents = "none";
         });
     }
@@ -66,7 +71,7 @@ document.addEventListener('DOMContentLoaded', () => {
     function playAI() {
         aiThinking = false;
         if (!gameActive) return;
-        const difficulty = document.querySelector('input[name="difficulty"]:checked');
+        const difficulty = document.querySelector('input[name="difficulty"]:checked')?.value ?? "hard";
         const bestMove = getMoveByDifficulty(board, aiSymbol, humanSymbol, difficulty);
         if (bestMove === null) return;
         
@@ -107,6 +112,9 @@ document.addEventListener('DOMContentLoaded', () => {
         playerSymbolText.textContent = `You play with the symbol ${humanSymbol}, so the AI plays with the symbol ${aiSymbol}`;
         playerSymbolText.style.transform = "translateX(0%)";
         playerSymbolText.style.opacity = 1;
+        winsInfos.textContent = '';
+        winsInfos.style.transform = 'translateX(200%)';
+        winsInfos.style.opacity = 0;
         
         if (aiSymbol === "X") {
             scheduleAI();
@@ -116,6 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
     cells.forEach((cell) => {
         cell.addEventListener("click", () => {
             const index = Number(cell.getAttribute("data-cell"));
+            if (cell.getAttribute("aria-disabled") === "true") return;
             
             if (!gameActive) { 
                 winsInfos.textContent = "Before you begin, click on \"Draw a symbol\" to choose the symbol";
@@ -128,7 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
             
             board[index] = humanSymbol;
             cell.textContent = humanSymbol;
-            cell.disabled = true;
+            cell.setAttribute("aria-disabled", "true");
             cell.style.pointerEvents = "none";
             cell.setAttribute("aria-label", `You placed ${humanSymbol} in this cell, row ${Math.floor(index / 3) + 1}, column ${(index % 3) + 1}`);
             

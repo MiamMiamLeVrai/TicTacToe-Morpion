@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="If you feel lost in all these variants, this page is for you. She explains the rules of each game mode available for Morpion.">
+        content="If you feel lost in all these variants, this page is for you. It explains the rules of each game mode available for Morpion.">
     <meta name="author" content="Simon HERIES (MiamMiamLeVrai)">
     <meta name="copyright" content="Copyright 2026 Simon HERIES (MiamMiamLeVrai)">
     <meta name="robots" content="index, follow">
@@ -18,7 +18,7 @@
 
     <meta property="og:title" content="Tic-Tac-Toe - Rules of game modes">
     <meta property="og:description"
-        content="If you feel lost in all these variants, this page is for you. She explains the rules of each game mode available for Morpion.">
+        content="If you feel lost in all these variants, this page is for you. It explains the rules of each game mode available for Morpion.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tictactoe-morpion.netlify.app/rules-en.html">
     <meta property="og:image" content="https://tictactoe-morpion.netlify.app/assets/img/png/Morpion-TicTacToe.png">
@@ -26,38 +26,41 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Tic-Tac-Toe - Rules of game modes">
     <meta name="twitter:description"
-        content="If you feel lost in all these variants, this page is for you. She explains the rules of each game mode available for Morpion.">
+        content="If you feel lost in all these variants, this page is for you. It explains the rules of each game mode available for Morpion.">
     <meta name="twitter:image" content="https://tictactoe-morpion.netlify.app/assets/img/png/Morpion-TicTacToe.png">
     <meta name="twitter:url" content="https://tictactoe-morpion.netlify.app/rules-en.html">
     <meta name="twitter:site" content="@Miammiam_am">
     <meta name="twitter:creator" content="@Miammiam_am">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/json/site.webmanifest">
-    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.0">
-    <link rel="stylesheet" href="assets/css/rules.css?v=3.4.0">
+    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.1">
+    <link rel="stylesheet" href="assets/css/rules.css?v=3.4.1">
 
     <link rel="canonical" href="https://tictactoe-morpion.netlify.app/rules-en.html">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-en.html" hreflang="en-US">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-fr.html" hreflang="fr-FR">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-es.html" hreflang="es-ES">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-en.html" hreflang="en">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-fr.html" hreflang="fr">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-es.html" hreflang="es">
     <link rel="alternate" hreflang="x-default" href="https://tictactoe-morpion.netlify.app/">
 
     <title>Tic-Tac-Toe - Rules of game modes</title>
 </head>
 
 <body>
+    <a href="#topPage" aria-label="Back to top">Back to top</a>
     <nav id="navbarMove" aria-label="Main navigation">
         <div class="nav-logo">
             <img src="assets/img/png/Logo_Morpion.png" alt="Tic-Tac-Toe Logo" width="80" height="80"
                 fetchpriority="high" decoding="async" class="logo-navbar"><span>Tic-Tac-Toe - Rules</span>
         </div>
-        <button id="menuButton" class="menu-button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-        <ul>
+        <button id="menuButton" class="menu-button" aria-controls="navMenu" aria-expanded="false">☰</button>
+        <ul id="navMenu">
             <li>
                 <a href="homepage-en.html">Homepage</a>
             </li>
@@ -80,15 +83,16 @@
     <div class="navpage-rules" role="navigation" aria-label="Navigation bar for each game mode">
         <a href="#classic">Classic Tic-Tac-Toe</a>
         <a href="#vsIA">Tic-Tac-Toe vs AI</a>
-        <a href="#5x5">Tic-Tac-Toe XL</a>
+        <a href="#xl">Tic-Tac-Toe XL</a>
     </div>
     <div class="background" aria-hidden="true"></div>
     <main>
         <section class="start-body">
             <h2>Small introduction</h2>
             <p>
-                You are here because you have forgotten how to play a particular mode, isn’t it &#128527;? Don’t worry,
-                it happens to everyone. You have detailed explanations of all the variants of the Morpion, even its
+                You are here because you have forgotten how to play a particular mode, aren't you &#128527;? Don’t
+                worry,
+                it happens to everyone. You have detailed explanations of all the variants of the Tic-Tac-Toe, even its
                 classic version, we never know &#128064; ! Take the time to read carefully to fully understand their own
                 specificities, and then you will be at peace when you play.
             </p>
@@ -109,14 +113,14 @@
                     </figcaption>
                 </figure>
                 <figure>
-                    <img src="assets/img/png/Success_3.png" alt="Vertical Alignment Example" width="170" height="170"
+                    <img src="assets/img/png/Success_2.png" alt="Vertical Alignment Example" width="170" height="170"
                         loading="lazy" fetchpriority="low" decoding="async">
                     <figcaption>
                         An example of vertical alignment
                     </figcaption>
                 </figure>
                 <figure>
-                    <img src="assets/img/png/Success_2.png" alt="Diagonal Alignment Example" width="170" height="170"
+                    <img src="assets/img/png/Success_3.png" alt="Diagonal Alignment Example" width="170" height="170"
                         loading="lazy" fetchpriority="low" decoding="async">
                     <figcaption>
                         An example of diagonal alignment
@@ -131,42 +135,42 @@
                 </figure>
             </div>
             <p>
-                To win? As shown just before, line them up first before the second player. If all the squares of the
+                To win? As shown just before, line them up first before the second player. If all the cells of the
                 grid are filled without any player having managed to align their identical symbols, the game ends in a
                 draw. Simple, isn’t it?
             </p>
         </section>
 
         <section class="middle-body" id="vsIA">
-            <h2>Rules of Tic-Tac-Toe VS IA</h2>
+            <h2>Rules of Tic-Tac-Toe VS AI</h2>
             <p>
-                This game mode is identical to the classic Morpion, with &#10024;<b>an extra little trick</b>&#10024;.
+                This game mode is identical to the classic Tic-Tac-Toe, with &#10024;<b>an extra little trick</b>&#10024;.
                 It's always about playing in a grid of the same size as the classic version, and aligning its symbols in
                 three different ways that you will find by clicking <a href="#xoAlign">just here</a>. But the second
                 player is not your friend or a member of your family; it’s against the AI &#128556;. The choice of
                 symbols? It will always be done at random and the AI will automatically choose the other symbol.
                 &#9888;&#65039; Be careful, the AI will always play first if it chooses <b>ONLY</b> the symbol X, but
-                the goal of the game remains the same, no surprise effect, promise &#128521;. AI is <b>REALLY</b>
-                formidable and very hard to beat, so be strategic and good luck!
+                the goal of the game remains the same, no surprise effect, promise &#128521;. The AI is <b>REALLY</b>
+                formidable, if you choose the "Impossible" difficulty, while if you choose one of the two difficulties
+                "Medium" and "Easy", you will have a better chance to beat it. So be strategic and good luck!
             </p>
         </section>
 
-        <section class="end-body" id="5x5">
+        <section class="end-body" id="xl">
             <h2>Rules of Tic-Tac-Toe 5x5</h2>
             <p>
-                So this one, we’re onto a very big (and tall) Morpion. The goal is to align your symbols in three
+                So this one, we’re onto a very big (and tall) Tic-Tac-Toe. The goal is to align your symbols in three
                 different ways, as usual you know the drill. But this time, the grid in question is not a simple 3x3
-                grid, but <b>a 5x5 grid! </b>, hence the name <q> Morpion XL </q> (oh my god &#129762;).
+                grid, but <b>a 5x5 grid! </b>, hence the name <q> Tic-Tac-Toe XL </q> (oh my god &#129762;).
             </p>
             <p>
                 Don't worry, it's not that complicated. You have the choice of one of two modes: against a player or
-                against the AI itself. If you choose against AI, the same principle of drawing lots as in fashion
+                against the AI itself. If you choose against AI, same principle of drawing lots as that of fashion
                 against an AI. If you take the mode against a player, the same principle of drawing lots as in classic
-                mode. And the rosters? All identical, except that here it's 5 rows of 5 columns to align, not 3 as in
+                mode. And the alignments? All identical, except that here it's 5 rows of 5 columns to align, not 3 as in
                 the classic mode.
             </p>
         </section>
-        <a href="#topPage" role="button" aria-label="Back to top">Back to top</a>
     </main>
     <footer>
         <section class="contact-area">
@@ -189,12 +193,12 @@
         <section class="credits">
             <b>
                 &copy; <span id="dateFooter"></span> - Simon HERIES (MiamMiamLeVrai) - All rights reserved - Version
-                3.4.0
+                3.4.1
             </b>
-            <span>More informations : <a href="homepage-en.html#creditsList" aria-label="Credits">Credits</a></span>
+            <span>More information : <a href="homepage-en.html#creditsList" aria-label="Credits">Credits</a></span>
         </section>
     </footer>
-    <script src="assets/javascript/animation.js?v=3.4.0" defer></script>
+    <script src="assets/javascript/animation.js?v=3.4.1" defer></script>
 </body>
 
 </html>

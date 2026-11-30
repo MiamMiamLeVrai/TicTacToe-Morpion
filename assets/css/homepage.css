@@ -99,14 +99,12 @@ nav ul li a {
 nav ul li a:hover {
     background-color: var(--nav-links-color);
     color: var(--link-color);
-    transform: translate(-4px, -4px);
     box-shadow: var(--nav-links-box-shadow);
 }
 
 nav ul li a:active {
     outline: 3px solid var(--nav-links-color);
     box-shadow: var(--nav-links-box-shadow);
-    transform: translateX(4px);
 }
 
 .header-start-page {
@@ -152,13 +150,11 @@ nav ul li a:active {
     background-color: var(--button-border-color);
     color: var(--background-btn-color);
     border-color: var(--background-btn-color);
-    transform: translate(-10px, -10px);
     box-shadow: var(--button-box-shadow);
 }
 
 .start-body-button:active {
     box-shadow: var(--button-box-shadow);
-    transform: translate(-5px, -5px);
 }
 
 .start-body-button.start-body-hidden {
@@ -219,11 +215,6 @@ nav ul li a:active {
     color: var(--background-btn-color);
     border-color: var(--background-btn-color);
     box-shadow: var(--button-box-shadow);
-    transform: translate(-5px, -5px);
-}
-
-.end-body a:active {
-    transform: translate(2px, 2px);
 }
 
 footer {
@@ -253,14 +244,6 @@ footer {
     transition: transform 0.7s cubic-bezier(0.23, 1, 0.320, 1);
     padding: 0 20px 0 0;
     margin: 20px 0;
-}
-
-.contact-list p a i:hover {
-    transform: scale(1.1) translateX(10px);
-}
-
-.contact-list p a i:active {
-    transform: scale(0.95);
 }
 
 .explanation-list dl {
@@ -311,6 +294,40 @@ footer b {
         transition: none !important;
         scroll-behavior: auto !important;
         transform: none !important;
+    }
+}
+
+@media (hover: hover) {
+    .end-body a:hover {
+        transform: translate(-5px, -5px);
+    }
+
+    .end-body a:active {
+        transform: translate(2px, 2px);
+    }
+
+    .start-body-button:hover {
+        transform: translate(-10px, -10px);
+    }
+
+    .start-body-button:active {
+        transform: translate(-5px, -5px);
+    }
+
+    nav ul li a:hover {
+        transform: translate(-4px, -4px);
+    }
+
+    nav ul li a:active {
+        transform: translateX(4px);
+    }
+
+    .contact-list p a i:hover {
+        transform: scale(1.1) translateX(10px);
+    }
+
+    .contact-list p a i:active {
+        transform: scale(0.95);
     }
 }
 

@@ -134,14 +134,7 @@ nav span {
     background: var(--button-text-color);
     color: var(--background-btn-color);
     border-color: var(--background-btn-color);
-    transform: translate(-5px, -5px);
     box-shadow: var(--button-box-shadow);
-}
-
-.start-body a:active,
-.middle-body a:active,
-.end-body a:active {
-    transform: translate(2px, 2px);
 }
 
 footer {
@@ -163,6 +156,20 @@ footer b {
         transition: none !important;
         scroll-behavior: auto !important;
         transform: none !important;
+    }
+}
+
+@media (hover: hover) {
+    .start-body a:hover,
+    .middle-body a:hover,
+    .end-body a:hover {
+        transform: translate(-5px, -5px);
+    }
+
+    .start-body a:active,
+    .middle-body a:active,
+    .end-body a:active {
+        transform: translate(2px, 2px);
     }
 }
 

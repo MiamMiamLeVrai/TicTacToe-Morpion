@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr-FR">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -31,35 +31,38 @@
     <meta name="twitter:url" content="https://tictactoe-morpion.netlify.app/homepage-fr.html">
     <meta name="twitter:site" content="@Miammiam_am">
     <meta name="twitter:creator" content="@Miammiam_am">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/json/site.webmanifest">
-    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.0">
-    <link rel="stylesheet" href="assets/css/homepage.css?v=3.4.0">
+    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.1">
+    <link rel="stylesheet" href="assets/css/homepage.css?v=3.4.1">
 
     <link rel="canonical" href="https://tictactoe-morpion.netlify.app/homepage-fr.html">
-    <link rel="alternate" hreflang="fr-FR" href="https://tictactoe-morpion.netlify.app/homepage-fr.html">
-    <link rel="alternate" hreflang="en-US" href="https://tictactoe-morpion.netlify.app/homepage-en.html">
-    <link rel="alternate" hreflang="es-ES" href="https://tictactoe-morpion.netlify.app/homepage-es.html">
+    <link rel="alternate" hreflang="fr" href="https://tictactoe-morpion.netlify.app/homepage-fr.html">
+    <link rel="alternate" hreflang="en" href="https://tictactoe-morpion.netlify.app/homepage-en.html">
+    <link rel="alternate" hreflang="es" href="https://tictactoe-morpion.netlify.app/homepage-es.html">
     <link rel="alternate" hreflang="x-default" href="https://tictactoe-morpion.netlify.app/">
 
     <title>Page d'accueil du Morpion</title>
 </head>
 
 <body>
+    <a href="#startBody" id="startbodyMove" class="start-body-button">Contenu principal</a>
     <nav id="navbarMove" aria-label="Navigation principale">
         <div class="nav-logo">
             <img src="assets/img/png/Logo_Morpion.png" alt="Logo du Morpion" width="80" height="80" fetchpriority="high"
                 decoding="async" class="logo-navbar">
             <span>Morpion - Accueil</span>
         </div>
-        <button id="menuButton" class="menu-button" aria-label="Ouvre le menu de navigation"
+        <button id="menuButton" class="menu-button" aria-controls="navMenu"
             aria-expanded="false">☰</button>
-        <ul>
+        <ul id="navMenu">
             <li>
                 <a href="download-fr.html">Téléchargement</a>
             </li>
@@ -79,7 +82,6 @@
             decoding="async" fetchpriority="high">
         <h1>Morpion - Page d'accueil</h1>
     </header>
-    <a href="#startBody" id="startbodyMove" class="start-body-button">Contenu principal</a>
     <div class="background" aria-hidden="true"></div>
     <main id="startBody">
         <section class="start-body">
@@ -88,12 +90,12 @@
                 Et si je vous disais que jouer au Morpion sur papier, est terminé ? Avec ce site, je peux
                 vous affirmer que vous allez abandonner la version papier &#128064;.
                 Il vous suffit juste de trois fois rien : un écran, un endroit paisible, une simple connexion
-                internet et c'est tout. Fini tous ces moments ou vous deviez sortir une feuille, un crayon ou un stylo
+                internet et c'est tout. Fini tous ces moments où vous deviez sortir une feuille, un crayon ou un stylo
                 pour
-                jouer, puis une fois que votre feuille est remplie d'une vingtaine de grille,
+                jouer, puis une fois que votre feuille est remplie d'une vingtaine de grilles,
                 trouver une place sur cette même feuille. Et si vous n'en trouvez pas, devoir chercher une autre feuille
                 vierge pour gribouiller, et de recommencer encore et encore, jusqu'à n'en plus finir&mldr;
-                pauvres arbres qui ont du subîr tous ces coups de crayons et stylos &#128532;.
+                pauvres arbres qui ont dû subir tous ces coups de crayons et stylos &#128532;.
             </p>
         </section>
         <section class="middle-body">
@@ -101,13 +103,13 @@
             <p>
                 Bien évidemment il y aura différents modes de jeu disponibles,
                 mais avant de vous jeter dans le vif du sujet, <b>TOUS</b> les modes de jeu
-                ont une seule et même règle identique : deux joueurs maximums doivent placer les symboles <i>(X et
+                ont une seule et même règle identique : deux joueurs maximum doivent placer les symboles <i>(X et
                     O)</i>
                 dans une grille. Celui qui aligne ses symboles identiques gagne la partie : un jeu simple pour une règle
                 simple&mldr; KABOUM !!! &#129327;.
-                D'ailleurs dans cette base on peut imaginer plusieurs modes :
+                D'ailleurs, on peut imaginer plusieurs modes de jeu, comme par exemple :
                 une version classique <i>(qui correspond au mode Joueur VS Joueur)</i>, un mode contre
-                une IA, <b>un mode 5x5 <i> (qui est ENFIN disponible)</i></b>, etc. Bref, plein d'idées qui peut sortir
+                une IA, <b>un mode 5x5 <i> (qui est ENFIN disponible)</i></b>, etc. Bref, pleins d'idées qui peuvent sortir
                 du cerveau d'un développeur web.
                 Avec tout ça, si vous dites que vous vous ennuyez, je sais pas quoi faire de plus&mldr;
             </p>
@@ -122,7 +124,7 @@
                 directement sur votre navigateur, pas besoin d'installer des
                 applications inutiles et douteuses, faites moi confiance &#128521;.
             </p>
-            <a href="choice-modes-fr.html" role="button" aria-label="Choisis ton mode de jeu">Choisis ton mode de
+            <a href="choice-modes-fr.html" aria-label="Choisis ton mode de jeu">Choisis ton mode de
                 jeu</a>
         </section>
     </main>
@@ -144,7 +146,7 @@
             <p>
                 <a href="https://github.com/MiamMiamLeVrai" target="_blank" rel="noopener noreferrer"
                     aria-label="Profil GitHub (ouvre un nouvel onglet)">
-                    <i class="fa-brands fa-square-github" aria-hidden="true"></i>
+                    <i class="fa-brands fa-github" aria-hidden="true"></i>
                 </a>
                 Profil GitHub
             </p>
@@ -182,7 +184,7 @@
                 <dd>
                     Pour ceux qui veulent voir d'autres langues
                     que le français, ou l'anglais, ou même l'espagnol&mldr;
-                    bref, pour les curieux en faite.
+                    bref, pour les curieux en fait.
                 </dd>
             </dl>
         </section>
@@ -208,10 +210,10 @@
         </section>
         <b>
             &copy; <span id="dateFooter"></span> - Simon HERIES (MiamMiamLeVrai) - Tous droits
-            réservés - Version 3.4.0
+            réservés - Version 3.4.1
         </b>
     </footer>
-    <script src="assets/javascript/animation.js?v=3.4.0" defer></script>
+    <script src="assets/javascript/animation.js?v=3.4.1" defer></script>
 </body>
 
 </html>

@@ -1,6 +1,6 @@
 # Morpion - Tic-Tac-Toe
 
-## 🇫🇷 Tic-Tac-Toe (First Personal Web Project)
+## 🇺🇸 Tic-Tac-Toe (First Personal Web Project)
 
 🔗 Link to access the Tic-Tac-Toe game directly: <https://tictactoe-morpion.netlify.app/tictactoe-en.html>
 
@@ -33,7 +33,7 @@ No external applications or web extensions are required for this project as it i
 
 1. Browse the website from the homepage by clicking 👉[right here](https://tictactoe-morpion.netlify.app/)👈
 
-2. Clone or download the project using GitHub Desktop or directly from the GitHub website
+2. Clone or download the project using GitHub Desktop or directly from the GitHub website. ⚠️ __Disclaimer!!!__ ⚠️: The project is constantly evolving and is expected to be updated regularly. Also, for the web project to function fully, it is recommended to use a web hosting extension or application to launch a local server for the project; Prepros, Live Server, XAMPP, WAMP, etc. (I recommend Prepros or Live Server for simple and quick use)
 
 3. Go directly to the Tic-Tac-Toe game by clicking the first link displayed at the top ⬆️
 
@@ -51,13 +51,23 @@ No external applications or web extensions are required for this project as it i
 
 ---
 
+### 🎮 Different game modes available
+
+- The Classic Tic-Tac-Toe, with a player prize draw system represented by the symbols X and O.
+
+- Tic-tac-toe against the computer, with a player draw system represented by the symbols X and O, and a MiniMax algorithm for the computer, with three difficulty levels: Easy, Medium, and Impossible (only available for the classic mode, against AI).
+
+- The Tic-Tac-Toe XL (or Morpion 5x5), with a player draw system represented by the symbols X and O, and the possibility to play as two players or against the computer, with an adapted MiniMax algorithm for Morpion XL.
+
+---
+
 ### ⚠️ Important Information
 
 1. This project is __constantly evolving__ and will be regularly updated, improved, and optimized. This applies to JavaScript, CSS3, and HTML. Version numbers are described in the section below ⬇️
 
 2. This project is __intended to be developed as much as possible without using AI__, whether it be Claude or GitHub Copilot. Their use has been helpful in certain critical areas, such as the JavaScript game logic, the MiniMax algorithm, and some CSS3 design elements.
 
-3. The project includes a link to download the project's web elements. These web elements are free to use, but you must credit me if you use them for commercial or non-commercial purposes. For more details on how to use them, see the `credits.md` file located in the `assets/download` folder.
+3. The project includes a link to download the project's web elements. These web elements are free to use, but you must credit me if you use them for commercial or non-commercial purposes. For more details on how to use them, see the `credits.md` located in `download.zip`.
 
 4. The project is developed for modern browsers and does not guarantee compatibility with older browsers.
 
@@ -89,9 +99,9 @@ No external applications or web extensions are required for this project as it i
 ### 🎮 Description
 
 __Voici mon tout premier projet web et aussi mon premier projet de portfolio : le jeu du Morpion.__ 😊
-C'est un projet web qui me tient personnellement à cœur car l'idée est venu vers la fin de ma Licence Informatique à l'Univeristé (depuis Décembre 2025). Ce projet est conçu pour un but précis :
+C'est un projet web qui me tient personnellement à cœur car l'idée est venue vers la fin de ma Licence Informatique à l'Université (depuis Décembre 2025). Ce projet est conçu pour un but précis :
 
-- Maitrîser les trois langages primaires du développement web; c'est-à-dire HTML, CSS et JavaScript
+- Maîtriser les trois langages primaires du développement web; c'est-à-dire HTML, CSS et JavaScript
 - Consolider mes connaissances appris en Licence Informatique
 - Apprendre et améliorer la conception UX/UI des sites webs
 
@@ -115,7 +125,7 @@ Aucune installations d'applications externes ou d'extensions webs ne sont néces
 
 1. Parcourir le site web depuis la page d'accueil en cliquant 👉[juste ici](https://tictactoe-morpion.netlify.app/)👈
 
-2. Clonez ou télécharger le projet avec GitHub Desktop ou directement sur le site GitHub
+2. Clonez ou télécharger le projet avec GitHub Desktop ou directement sur le site GitHub. ⚠️ __Attention !!!__ ⚠️ : Le projet évolue constamment et est prévu à être mis à jour régulièrement, et aussi, pour que le projet web fonctionne dans sa totalité, il est recommandé d'utiliser une extension ou une application d'hébergeur web pour lancer un serveur local pour le projet ; Prepros, Live Server, XAMPP, WAMP, etc. (je vous recommande Prepros ou Live Server pour une utilisation simple et rapide)
 
 3. Accéder directement dans la partie jeu du Morpion en cliquant sur le premier lien affiché juste en haut ⬆️
 
@@ -129,7 +139,17 @@ Aucune installations d'applications externes ou d'extensions webs ne sont néces
 
 - Un bouton de réinitialisation du jeu pour recommencer une partie à l'infini
 
-- Trois langues disponibles : français, anglais et espagnole
+- Trois langues disponibles : français, anglais et espagnol
+
+---
+
+### 🎮 Différents modes de jeu disponibles
+
+- Le Morpion Classique, avec un système de tirage au sort du joueur représentés par les symboles X et O.
+
+- Le Morpion contre l'ordinateur, avec un système de tirage au sort du joueur représentés par les symboles X et O, et un algorithme MiniMax pour l'ordinateur, avec trois niveaux de difficulté : Facile, Moyen et Impossible (uniquement disponible pour le mode classique, contre l'IA).
+
+- Le Morpion XL (ou Morpion 5x5), avec un système de tirage au sort du joueur représentés par les symboles X et O, et la possibilité de jouer à 2 joueurs ou contre l'ordinateur, avec un algorithme MiniMax adapté pour le Morpion XL.
 
 ---
 
@@ -139,7 +159,7 @@ Aucune installations d'applications externes ou d'extensions webs ne sont néces
 
 2. Le projet est __prévu à être développé le plus possible sans utiliser une IA__, que ça soit Claude ou GitHub Copilot. Leurs utilisations m'a été utile à des points assez sensibles comme la logique du jeu en JavaScript, l'algorithme MiniMax ou encore certains design en CSS3.
 
-3. Le projet contient un lien pour télécharger les éléments webs du projet, l'utilisation de ces éléments webs sont libre de droits, mais vous devez les créditer à mon nom si vous voulez les utiliser pour des fins lucratifs ou non. Pour plus de précisions de comment les utiliser sont décrites dans le fichier `credits.md` dans le chemin de dossier `assets/download`
+3. Le projet contient un lien pour télécharger les éléments webs du projet, l'utilisation de ces éléments webs sont libre de droits, mais vous devez les créditer à mon nom si vous voulez les utiliser pour des fins lucratifs ou non. Pour plus de précisions de comment les utiliser sont décrites dans le fichier `credits.md` dans `download.zip`
 
 4. Le projet est développé pour des navigateurs modernes et ne garantit pas une compatibilité avec les anciens navigateurs.
 

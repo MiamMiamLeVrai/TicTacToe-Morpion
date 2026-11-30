@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -38,27 +38,28 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/json/site.webmanifest">
-    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.0">
-    <link rel="stylesheet" href="assets/css/download.css?v=3.4.0">
+    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.1">
+    <link rel="stylesheet" href="assets/css/download.css?v=3.4.1">
 
     <link rel="canonical" href="https://tictactoe-morpion.netlify.app/download-en.html">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/download-en.html" hreflang="en-US">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/download-fr.html" hreflang="fr-FR">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/download-es.html" hreflang="es-ES">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/download-en.html" hreflang="en">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/download-fr.html" hreflang="fr">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/download-es.html" hreflang="es">
     <link rel="alternate" hreflang="x-default" href="https://tictactoe-morpion.netlify.app/">
 
     <title>Tic-Tac-Toe - Download</title>
 </head>
 
 <body>
+    <a href="#startBody" id="startbodyMove" class="start-body-button">Main content</a>
     <nav id="navbarMove" aria-label="Main navigation">
         <div class="nav-logo">
             <img src="assets/img/png/Logo_Morpion.png" alt="Tic-Tac-Toe Logo" width="80" height="80"
                 fetchpriority="high" decoding="async" class="logo-navbar">
             <span>Tic-Tac-Toe - Download</span>
         </div>
-        <button id="menuButton" class="menu-button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-        <ul>
+        <button id="menuButton" class="menu-button" aria-controls="navMenu" aria-expanded="false">☰</button>
+        <ul id="navMenu">
             <li>
                 <a href="homepage-en.html">Homepage</a>
             </li>
@@ -76,7 +77,6 @@
             height="410" fetchpriority="high" decoding="async">
         <h1>Tic-Tac-Toe - Download</h1>
     </header>
-    <a href="#startBody" id="startbodyMove" class="start-body-button">Main content</a>
     <div class="background" aria-hidden="true"></div>
     <main id="startBody">
         <section class="start-body">
@@ -85,8 +85,8 @@
                 It's quite rare for a developer to show all the elements of their site, whether they are images, the
                 carefully chosen character style, or a background, right? If that's the case, it means the developer is
                 really nice and proud to share his work. And just for that, he deserves a good grade &#128175;.
-                On this page you can get <b>ALL</b> those who are present in this site: the images in PNG, the famous
-                background present everywhere, the logos and even the fonts used. He's a generous developer, you say!
+                On this page you can get <b>ALL</b> assets in this site: the images in PNG, the famous
+                background present everywhere, the logos and even the fonts used. He's a generous developer!
                 And the developer will tell you: <b>YES!</b> &#128578;&#8205;&#8597;&#65039;
             </p>
         </section>
@@ -96,7 +96,7 @@
             </h2>
             <div class="assets-list">
                 <figure>
-                    <img src="assets/download/Logo_Morpion.png" alt="Tic-Tac-Toe Logo" width="128" height="128"
+                    <img src="assets/img/png/Logo_Morpion.png" alt="Tic-Tac-Toe Logo" width="128" height="128"
                         loading="lazy" decoding="async" fetchpriority="low">
                     <figcaption>
                         Tic-Tac-Toe Logo made on Canva
@@ -104,7 +104,7 @@
                 </figure>
 
                 <figure>
-                    <img src="assets/download/Morpion_Fond_Ecran.png" alt="Main background of the site pages"
+                    <img src="assets/img/png/Morpion_Fond_Ecran.png" alt="Main background of the site pages"
                         width="854" height="480" loading="lazy" decoding="async" fetchpriority="low">
                     <figcaption>
                         Main background of the site pages created on Canva
@@ -112,7 +112,7 @@
                 </figure>
 
                 <figure>
-                    <img src="assets/download/Success_1.png" alt="Horizontal success icon" width="128" height="128"
+                    <img src="assets/img/png/Success_1.png" alt="Horizontal success icon" width="128" height="128"
                         loading="lazy" decoding="async" fetchpriority="low">
                     <figcaption>
                         Horizontal success icon created on Canva
@@ -120,7 +120,7 @@
                 </figure>
 
                 <figure>
-                    <img src="assets/download/Success_2.png" alt="Vertical success icon" width="128" height="128"
+                    <img src="assets/img/png/Success_2.png" alt="Vertical success icon" width="128" height="128"
                         loading="lazy" decoding="async" fetchpriority="low">
                     <figcaption>
                         Vertical success icon created on Canva
@@ -128,7 +128,7 @@
                 </figure>
 
                 <figure>
-                    <img src="assets/download/Success_3.png" alt="Diagonal success icon" width="128" height="128"
+                    <img src="assets/img/png/Success_3.png" alt="Diagonal success icon" width="128" height="128"
                         loading="lazy" decoding="async" fetchpriority="low">
                     <figcaption>
                         Diagonal success icon created on Canva
@@ -136,13 +136,15 @@
                 </figure>
 
                 <figure>
-                    <img src="assets/download/Tie.png" alt="Tie icon" width="128" height="128" loading="lazy"
+                    <img src="assets/img/png/Tie.png" alt="Tie icon" width="128" height="128" loading="lazy"
                         decoding="async" fetchpriority="low">
-                    <figcaption>Tie icon created on Canva</figcaption>
+                    <figcaption>
+                        Tie icon created on Canva
+                    </figcaption>
                 </figure>
 
                 <figure>
-                    <img src="assets/download/Morpion-TicTacToe.png" alt="Poster image for link sharing" width="320"
+                    <img src="assets/img/png/Morpion-TicTacToe.png" alt="Poster image for link sharing" width="320"
                         height="200" loading="lazy" decoding="async" fetchpriority="low">
                     <figcaption>
                         Poster image for link sharing created on Canva
@@ -156,7 +158,7 @@
                 By clicking on the button below, a zip file will be downloaded with all the elements and the credits.md
                 file, which explains the copyright.
             </b>
-            <a href="assets/download.zip" download="download.zip" aria-label="Folder in zip format">Download the
+            <a href="assets/download.zip" download="Download.zip" aria-label="Folder in zip format">Download the
                 folder</a>
         </div>
     </main>
@@ -181,12 +183,12 @@
         <section class="credits">
             <b>
                 &copy; <span id="dateFooter"></span> - Simon HERIES (MiamMiamLeVrai) - All rights reserved - Version
-                3.4.0
+                3.4.1
             </b>
-            <span>More informations : <a href="homepage-en.html#creditsList" aria-label="Credits">Credits</a></span>
+            <span>More information : <a href="homepage-en.html#creditsList" aria-label="Credits">Credits</a></span>
         </section>
     </footer>
-    <script src="assets/javascript/animation.js?v=3.4.0" defer></script>
+    <script src="assets/javascript/animation.js?v=3.4.1" defer></script>
 </body>
 
 </html>

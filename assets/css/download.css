@@ -99,14 +99,12 @@ nav ul li a {
 nav ul li a:hover {
     background-color: var(--nav-links-color);
     color: var(--link-color);
-    transform: translate(-4px, -4px);
     box-shadow: var(--nav-links-box-shadow);
 }
 
 nav ul li a:active {
     outline: 3px solid var(--nav-links-color);
     box-shadow: var(--nav-links-box-shadow);
-    transform: translateX(4px);
 }
 
 .header-start-page {
@@ -152,13 +150,11 @@ nav ul li a:active {
     background-color: var(--button-border-color);
     color: var(--background-btn-color);
     border-color: var(--background-btn-color);
-    transform: translate(-10px, -10px);
     box-shadow: var(--button-box-shadow);
 }
 
 .start-body-button:active {
     box-shadow: var(--button-box-shadow);
-    transform: translate(-5px, -5px);
 }
 
 .start-body-button.start-body-hidden {
@@ -249,11 +245,6 @@ nav ul li a:active {
     color: var(--background-btn-color);
     border-color: var(--background-btn-color);
     box-shadow: var(--button-box-shadow);
-    transform: translate(-5px, -5px);
-}
-
-.download-body a:active {
-    transform: translate(2px, 2px);
 }
 
 .download-body b {
@@ -289,14 +280,6 @@ footer .contact i {
     transition: transform 0.7s cubic-bezier(0.23, 1, 0.320, 1);
     margin: 8px 16px 8px 0;
     cursor: pointer;
-}
-
-footer .contact i:hover {
-    transform: scale(1.1);
-}
-
-footer .contact i:active {
-    transform: scale(0.95);
 }
 
 footer .contact a {
@@ -340,6 +323,40 @@ footer .credits span a:hover {
         transition: none !important;
         scroll-behavior: auto !important;
         transform: none !important;
+    }
+}
+
+@media (hover: hover) {
+    .download-body a:hover {
+        transform: translate(-5px, -5px);
+    }
+
+    .download-body a:active {
+        transform: translate(2px, 2px);
+    }
+    
+    .start-body-button:hover {
+        transform: translate(-10px, -10px);
+    }
+
+    .start-body-button:active {
+        transform: translate(-5px, -5px);
+    }
+
+    nav ul li a:hover {
+        transform: translate(-4px, -4px);
+    }
+
+    nav ul li a:active {
+        transform: translateX(4px);
+    }
+
+    footer .contact i:hover {
+        transform: scale(1.1);
+    }
+    
+    footer .contact i:active {
+        transform: scale(0.95);
     }
 }
 
@@ -434,10 +451,6 @@ footer .credits span a:hover {
         margin: 15px 30px;
     }
 
-    .download-body a {
-        margin: 25px 30px;
-    }
-
     footer {
         flex-direction: column;
     }
@@ -484,6 +497,11 @@ footer .credits span a:hover {
     .header-start-page {
         padding: 150px 50px 50px 50px;
         gap: 80px;
+    }
+
+    h1 {
+        min-width: 0;
+        overflow-wrap: anywhere;
     }
 
     .logo-title {

@@ -1,22 +1,22 @@
 # Morpion - Tic-Tac-Toe
 
-## 🇫🇷 Credits
+## 🇺🇸 Credits
 
 ### 🛜 Websites and software used for website development
 
 #### 💻 Websites visited
 
-- [https://www.freeconvert.com](Freeconvert.com): Formerly used as an image format converter, this site is no longer used for this project due to the use of Canva for images and the availability of free images on Font Awesome. But because I'd used it before, it'll stay here 😆
+- [Freeconvert.com](https://www.freeconvert.com): Formerly used as an image format converter, this site is no longer used for this project due to the use of Canva for images and the availability of free images on Font Awesome. But because I'd used it before, it'll stay here 😆
 
-- [https://favicon.io](Favicon.io): Website for creating various favicon formats for any browser and generator of the `site.webmanifest` file
+- [Favicon.io](https://favicon.io): Website for creating various favicon formats for any browser and generator of the `site.webmanifest` file
 
-- [https://coolors.co/?home](Coolors.co): Free mixer that creates random color palettes
+- [Coolors.co](https://coolors.co/?home): Free mixer that creates random color palettes
 
-- [https://fonts.google.com](Fonts.google.com): The famous free font library whose font used for the project is 👉 [Outfit](https://fonts.google.com/specimen/Outfit?query=Outfit&preview.script=Latn)👈
+- [Fonts.google.com](https://fonts.google.com): The famous free font library whose font used for the project is 👉 [Outfit](https://fonts.google.com/specimen/Outfit?query=Outfit&preview.script=Latn)👈
 
-- [https://fontsource.org/tools/converter](Fontsource.com): Free font format converter, in this case from TTF to WOFF2, so the font is better suited for web use
+- [Fontsource.com](https://fontsource.org/tools/converter): Free font format converter, in this case from TTF to WOFF, so the font is better suited for web use
 
-- [https://fontawesome.com](Fontawesome.com): Free icon library whose icons are used for GitHub, X (Twitter), and LinkedIn
+- [Fontawesome.com](https://fontawesome.com): Free icon library whose icons are used for GitHub, X (Twitter), and LinkedIn
 
 #### Software Used and its Use Case
 
@@ -46,17 +46,17 @@ If you'd like to use them, feel free to contact me on the social networks listed
 
 #### 💻 Sites visités
 
-- [https://www.freeconvert.com](Freeconvert.com) : Autrefois utilisé comme convertisseur de format d'image, ce site n'est plus exploité dans le cadre de ce projet, pour des raisons d'images créées grâce à l'application Canva, et le l'obtention des images gratuites sur Fontawesome. Mais parce que je l'avais utilisé avant, il restera ici 😆
+- [Freeconvert.com](https://www.freeconvert.com) : Autrefois utilisé comme convertisseur de format d'image, ce site n'est plus exploité dans le cadre de ce projet, pour des raisons d'images créées grâce à l'application Canva, et le l'obtention des images gratuites sur Fontawesome. Mais parce que je l'avais utilisé avant, il restera ici 😆
 
-- [https://favicon.io](Favicon.io) : Site permettant de créer plusieurs formats de favicons pour tout navigateur et générateur du fichier `site.webmanifest`
+- [Favicon.io](https://favicon.io) : Site permettant de créer plusieurs formats de favicons pour tout navigateur et générateur du fichier `site.webmanifest`
 
-- [https://coolors.co/?home](Coolors.co) : Mélangeur gratuit qui créé des palettes de couleurs aléatoire
+- [Coolors.co](https://coolors.co/?home) : Mélangeur gratuit qui créé des palettes de couleurs aléatoire
 
-- [https://fonts.google.com](Fonts.google.com) : La fameuse librairie de police gratuite dont la police utilisée pour le projet est 👉[Outfit](https://fonts.google.com/specimen/Outfit?query=Outfit&preview.script=Latn)👈
+- [Fonts.google.com](https://fonts.google.com) : La fameuse librairie de police gratuite dont la police utilisée pour le projet est 👉[Outfit](https://fonts.google.com/specimen/Outfit?query=Outfit&preview.script=Latn)👈
 
-- [https://fontsource.org/tools/converter](Fontsource.com) : Convertisseur gratuit de format de police, dans ce cas précis du TTF -> WOFF2, pour que la police s'adapte mieux à une utilisation web
+- [Fontsource.com](https://fontsource.org/tools/converter) : Convertisseur gratuit de format de police, dans ce cas précis du TTF -> WOFF, pour que la police s'adapte mieux à une utilisation web
 
-- [https://fontawesome.com](Fontawesome.com) : Librairie d'icônes gratuite dont les icônes utilisées sont Github, X (Twitter) et LinkedIn
+- [Fontawesome.com](https://fontawesome.com) : Librairie d'icônes gratuite dont les icônes utilisées sont Github, X (Twitter) et LinkedIn
 
 #### Logiciels utilisés avec son cas d'utilisation
 

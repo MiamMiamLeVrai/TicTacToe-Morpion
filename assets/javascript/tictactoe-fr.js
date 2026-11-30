@@ -35,6 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
             cell.textContent = "";
             cell.disabled = false;
             cell.style.pointerEvents = "auto";
+            cell.removeAttribute("aria-disabled");
             cell.setAttribute("aria-label", "Case vide, ligne " + (Math.floor(cell.getAttribute("data-cell") / 3) + 1) + ", colonne " + (cell.getAttribute("data-cell") % 3 + 1));
         });
     }
@@ -60,21 +61,18 @@ document.addEventListener("DOMContentLoaded", function () {
     cells.forEach((cell) => {
         cell.addEventListener("click", () => {
             const index = Number(cell.getAttribute("data-cell"));
+            if (cell.getAttribute("aria-disabled") === "true") return;
             if (!gameActive) {
                 resultText.style.transform = "translateX(0%)";
                 resultText.style.opacity = 1;
                 resultText.textContent = "Attends, tu cliques sur la case au lieu de \"Tirage au sort\" ? \ud83e\udd28";
                 return;
             }
-            if (board[index] !== "") {
-                cell.setAttribute("aria-label", `Cette case est prise par le joueur ${board[index]}`);
-                return;
-            }
 
             board[index] = currentPlayer;
             cell.textContent = currentPlayer;
             cell.setAttribute("aria-label", `Cette case vient d'être prise par le joueur ${currentPlayer}`);
-            cell.disabled = true;
+            cell.setAttribute("aria-disabled", "true");
             cell.style.pointerEvents = "none";
             restartBtn.disabled = false;
             restartBtn.style.pointerEvents = "auto";            
@@ -91,9 +89,13 @@ document.addEventListener("DOMContentLoaded", function () {
                 winsInfos.textContent = `Le joueur ${winner} a gagné \ud83c\udfc6 \ud83c\udf89 ! Une revanche ?`;
                 winsInfos.style.transform = "translateX(0%)";
                 winsInfos.style.opacity = 1;
+                turnInfos.textContent = "";
+                turnInfos.style.transform = "translateX(200%)";
+                turnInfos.style.opacity = 0;
                 gameActive = false;
                 cells.forEach(cell => {
-                    cell.disabled = true;
+                    if (cell.getAttribute("aria-disabled") === "true") return;
+                    cell.setAttribute("aria-disabled", "true");
                     cell.style.pointerEvents = "none";
                 });
                 return;
@@ -104,9 +106,13 @@ document.addEventListener("DOMContentLoaded", function () {
                     "Match nul ! \ud83d\ude35 Coup dur, mais vous pouvez relancer une partie !";
                 winsInfos.style.transform = "translateX(0%)";
                 winsInfos.style.opacity = 1;
+                turnInfos.textContent = "";
+                turnInfos.style.transform = "translateX(200%)";
+                turnInfos.style.opacity = 0;
                 gameActive = false;
                 cells.forEach(cell => {
-                    cell.disabled = true;
+                    if (cell.getAttribute("aria-disabled") === "true") return;
+                    cell.setAttribute("aria-disabled", "true");
                     cell.style.pointerEvents = "none";
                     cell.setAttribute("aria-label", "Cases désactivées après match nul");
                 });

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="es-ES">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Si te sientes perdido en todas estas variantes, esta página es para ti. Explica las reglas de cada modo de juego disponible para el Morpion.">
+        content="Si te sientes perdido en todas estas variantes, esta página es para ti. Explica las reglas de cada modo de juego disponible para el Tres en Raya.">
     <meta name="author" content="Simon HERIES (MiamMiamLeVrai)">
     <meta name="copyright" content="Copyright 2026 Simon HERIES (MiamMiamLeVrai)">
     <meta name="robots" content="index, follow">
@@ -16,7 +16,7 @@
     <meta name="google-site-verification" content="_F7DWhtzfgylHbsyvVaQZ6ZclcI-buIk4YS_nCKpE4A">
     <meta name="language" content="es">
 
-    <meta property="og:title" content="Tres en Raya - Reglas de los modos de juego">
+    <meta property="og:title" content="Reglas de los modos de juego del Tres en Raya">
     <meta property="og:description"
         content="Si te sientes perdido en todas estas variantes, esta página es para ti. Explica las reglas de cada modo de juego disponible para el Tres en Raya.">
     <meta property="og:type" content="website">
@@ -24,41 +24,44 @@
     <meta property="og:image" content="https://tictactoe-morpion.netlify.app/assets/img/png/Morpion-TicTacToe.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tres en Raya - Reglas de los modos de juego">
+    <meta name="twitter:title" content="Reglas de los modos de juego del Tres en Raya">
     <meta name="twitter:description"
-        content="Si te sientes perdido en todas estas variantes, esta página es para ti. Explica las reglas de cada modo de juego disponible para el Morpion.">
+        content="Si te sientes perdido en todas estas variantes, esta página es para ti. Explica las reglas de cada modo de juego disponible para el Tres en Raya.">
     <meta name="twitter:image" content="https://tictactoe-morpion.netlify.app/assets/img/png/Morpion-TicTacToe.png">
     <meta name="twitter:url" content="https://tictactoe-morpion.netlify.app/rules-es.html">
     <meta name="twitter:site" content="@Miammiam_am">
     <meta name="twitter:creator" content="@Miammiam_am">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/json/site.webmanifest">
-    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.0">
-    <link rel="stylesheet" href="assets/css/rules.css?v=3.4.0">
+    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.1">
+    <link rel="stylesheet" href="assets/css/rules.css?v=3.4.1">
 
     <link rel="canonical" href="https://tictactoe-morpion.netlify.app/rules-es.html">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-en.html" hreflang="en-US">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-fr.html" hreflang="fr-FR">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-es.html" hreflang="es-ES">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-en.html" hreflang="en">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-fr.html" hreflang="fr">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/rules-es.html" hreflang="es">
     <link rel="alternate" hreflang="x-default" href="https://tictactoe-morpion.netlify.app/">
 
     <title>Reglas de los modos de juego del Tres en Raya</title>
 </head>
 
 <body>
+    <a href="#topPage" aria-label="Volver a la parte superior de la página">Volver a la parte superior
+        de la página</a>
     <nav id="navbarMove" aria-label="Navegación principal">
         <div class="nav-logo">
             <img src="assets/img/png/Logo_Morpion.png" alt="Logo de Tres en Raya" width="80" height="80"
                 fetchpriority="high" decoding="async" class="logo-navbar"><span>Tres en Raya - Reglas</span>
         </div>
-        <button id="menuButton" class="menu-button" aria-label="Abrir el menú de navegación"
-            aria-expanded="false">☰</button>
-        <ul>
+        <button id="menuButton" class="menu-button" aria-controls="navMenu" aria-expanded="false">☰</button>
+        <ul id="navMenu">
             <li>
                 <a href="homepage-es.html">Inicio</a>
             </li>
@@ -75,13 +78,13 @@
     </nav>
     <header class="header-start-page">
         <img class="logo-title" src="assets/img/png/Logo_Morpion.png" alt="Logo de Tres en Raya" width="410"
-            height="410" decoding="async" loading="lazy" fetchpriority="high">
+            height="410" decoding="async" fetchpriority="high">
         <h1>Reglas de los modos de juego del Tres en Raya</h1>
     </header>
     <div class="navpage-rules" role="navigation" aria-label="Navigation">
         <a href="#classic">Clásico Tres en Raya</a>
         <a href="#vsIA">Tres en Raya Vs IA</a>
-        <a href="#5x5">Tres en Raya 5x5</a>
+        <a href="#xl">Tres en Raya 5x5</a>
     </div>
     <div class="background" aria-hidden="true"></div>
     <main>
@@ -89,15 +92,15 @@
             <h2>Una breve introducción</h2>
             <p>
                 Estás aquí porque olvidaste cómo se juega un modo en particular, ¿no es así &#128527;? No te preocupes,
-                nos pasa a todos. Usted tiene las explicaciones detalladas de todas las variantes del Morpion, incluso
-                su versión clásica, nunca se sabe &#128064;! Tómate el tiempo de leer atentamente para entender bien sus
+                nos pasa a todos. Usted tiene las explicaciones detalladas de todas las variantes del Tres en Raya, incluso
+                su versión clásica, nunca se sabe &#128064;. Tómate el tiempo de leer atentamente para entender bien sus
                 propias particularidades, y después estarás tranquilo cuando juegues.
             </p>
         </section>
         <section class="middle-body" id="classic">
             <h2>Reglas del Tres en Raya clásico</h2>
             <p>
-                El Morpion clásico, o Jugador VS Jugador, se juega en una cuadrícula de tamaño clásico 3x3. La elección
+                El Tres en Raya clásico, o Jugador VS Jugador, se juega en una cuadrícula de tamaño clásico 3x3. La elección
                 de los símbolos X y O se hace por sorteo, no es necesario crear una guerra por un solo símbolo
                 &#128518;. El objetivo de los dos jugadores es alinear tres de sus símbolos de tres maneras posibles:
             </p>
@@ -133,7 +136,7 @@
             </div>
             <p>
                 Para ganar? Como se muestra justo antes, alinearlos primero antes que el segundo jugador. Si todas las
-                casillas de la tabla se llenan sin que ningún jugador haya logrado alinear sus símbolos idénticos, el
+                celdas de la tabla se llenan sin que ningún jugador haya logrado alinear sus símbolos idénticos, el
                 juego termina en un empate. Es sencillo, ¿no?
             </p>
         </section>
@@ -141,24 +144,25 @@
         <section class="middle-body" id="vsIA">
             <h2>Reglas del Tres en Raya contra la IA</h2>
             <p>
-                Este modo de juego es idéntico al Morpion clásico, con <b>un pequeño detalle adicional</b>&#10024;.
+                Este modo de juego es idéntico al Tres en Raya clásico, con <b>un pequeño detalle adicional</b>&#10024;.
                 Siempre
                 se trata de jugar en una cuadrícula del mismo tamaño que la versión clásica, y alinear sus símbolos de
                 tres maneras diferentes que encontrarás haciendo clic <a href="#xoAlign">justo aquí</a>. Pero el segundo
                 jugador no es tu amigo o un miembro de tu familia; es contra la IA &#128556;. ¿La elección de los
                 símbolos? Siempre será al azar y la IA elegirá automáticamente el otro símbolo. &#9888;&#65039; Ten en
                 cuenta que la IA siempre jugará primero si elige <b>SOLO</b> el símbolo X, pero el objetivo del juego es
-                el mismo, sin sorpresas, prometido &#128521;. La IA es <b>REALMENTE</b> formidable y muy difícil de
-                derrotar, así que sé estratégico y buena suerte!
+                el mismo, sin sorpresas, prometido &#128521;. La IA es <b>REALMENTE</b> temible, si eliges la dificultad
+                "Imposible", mientras que si eliges una de las dos dificultades "Medio" y "Fácil", tendrás más
+                posibilidades de vencerlo. ¡Entonces sé estratégico y buena suerte!
             </p>
         </section>
 
-        <section class="end-body">
+        <section class="end-body" id="xl">
             <h2>Reglas del Tres en Raya XL</h2>
             <p>
-                Así que este, estamos en un Morpion muy grande (y grande). El objetivo es alinear sus símbolos de tres
+                Así que este, estamos en un Tres en Raya muy grande (y grande). El objetivo es alinear sus símbolos de tres
                 maneras diferentes, como siempre conoces la canción. Pero esta vez, la cuadrícula en cuestión no es una
-                cuadrícula de tamaño 3x3, sino <b> ¡5x5! </b>, de ahí el nombre <q> Morpion XL </q> (oh dios mío
+                cuadrícula de tamaño 3x3, sino <b>¡una cuadrícula de 5x5!</b>, de ahí el nombre <q> Tres en Raya XL </q> (oh dios mío
                 &#129762;).
             </p>
             <p>
@@ -169,8 +173,6 @@
                 modo clásico.
             </p>
         </section>
-        <a href="#topPage" role="button" aria-label="Volver a la parte superior de la página">Volver a la parte superior
-            de la página</a>
     </main>
     <footer>
         <section class="contact-area">
@@ -185,7 +187,7 @@
                     target="_blank" rel="noopener noreferrer">
                     <i class="fa-brands fa-github" aria-hidden="true"></i>
                 </a>
-                <a href="https://x.com/Miammiam_am" aria-label="Perfil Twitter (se abre en une pestaña nueva)"
+                <a href="https://x.com/Miammiam_am" aria-label="Perfil Twitter (se abre en una pestaña nueva)"
                     target="_blank" rel="noopener noreferrer">
                     <i class="fa-brands fa-square-x-twitter" aria-hidden="true"></i>
                 </a>
@@ -194,13 +196,13 @@
         <section class="credits">
             <b>
                 &copy; <span id="dateFooter"></span> - Simon HERIES (MiamMiamLeVrai) - Todos los derechos
-                reservados - Version 3.4.0
+                reservados - Versión 3.4.1
             </b>
             <span>Más información : <a href="homepage-es.html#creditsList" aria-label="Créditos del sitio">Créditos del
                     sitio</a></span>
         </section>
     </footer>
-    <script src="assets/javascript/animation.js?v=3.4.0" defer></script>
+    <script src="assets/javascript/animation.js?v=3.4.1" defer></script>
 </body>
 
 </html>

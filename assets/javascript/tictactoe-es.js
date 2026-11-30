@@ -35,7 +35,8 @@ document.addEventListener("DOMContentLoaded", function () {
             cell.textContent = "";
             cell.disabled = false;
             cell.style.pointerEvents = "auto";
-            cell.setAttribute("aria-label", "Casilla vacía, fila " + (Math.floor(cell.getAttribute("data-cell") / 3) + 1) + ", columna " + (cell.getAttribute("data-cell") % 3 + 1));
+            cell.removeAttribute("aria-disabled");
+            cell.setAttribute("aria-label", "Celda vacía, fila " + (Math.floor(cell.getAttribute("data-cell") / 3) + 1) + ", columna " + (cell.getAttribute("data-cell") % 3 + 1));
         });
     }
 
@@ -60,21 +61,18 @@ document.addEventListener("DOMContentLoaded", function () {
     cells.forEach((cell) => {
         cell.addEventListener("click", () => {
             const index = Number(cell.getAttribute("data-cell"));
+            if (cell.getAttribute("aria-disabled") === "true") return;
             if (!gameActive) {
                 resultText.style.transform = "translateX(0%)";
                 resultText.style.opacity = 1;
-                resultText.textContent = "Espera, ¿haces clic en la casilla en lugar de \"Sorteo\"? \ud83e\udd28";
-                return;
-            }
-            if (board[index] !== "") {
-                cell.setAttribute("aria-label", `Este espacio está ocupado por el jugador ${board[index]}`);
+                resultText.textContent = "Espera, ¿haces clic en la celda en lugar de \"Sorteo\"? \ud83e\udd28";
                 return;
             }
 
             board[index] = currentPlayer;
             cell.textContent = currentPlayer;
-            cell.setAttribute("aria-label", `Este cuadrado acaba de ser ocupado por el jugador ${currentPlayer}`);
-            cell.disabled = true;
+            cell.setAttribute("aria-label", `Esta celda acaba de ser ocupada por el jugador ${currentPlayer}`);
+            cell.setAttribute("aria-disabled", "true");
             cell.style.pointerEvents = "none";
             restartBtn.disabled = false;
             restartBtn.style.pointerEvents = "auto";
@@ -86,14 +84,18 @@ document.addEventListener("DOMContentLoaded", function () {
                 combo.forEach(index => {
                     cells[index].style.backgroundColor = "#00B400";
                     cells[index].style.color = "#2F2D2E";
-                    cells[index].setAttribute("aria-label", `Casillas ganadoras ocupadas por el jugador ${winner}`);
+                    cells[index].setAttribute("aria-label", `Celdas ganadoras ocupadas por el jugador ${winner}`);
                 });
                 winsInfos.textContent = `¡El jugador ${winner} ganó \ud83c\udfc6 \ud83c\udf89! ¿Una revancha?`;
                 winsInfos.style.transform = "translateX(0%)";
                 winsInfos.style.opacity = 1;
+                turnInfos.textContent = "";
+                turnInfos.style.transform = "translateX(200%)";
+                turnInfos.style.opacity = 0;
                 gameActive = false;
                 cells.forEach(cell => {
-                    cell.disabled = true;
+                    if (cell.getAttribute("aria-disabled") === "true") return;
+                    cell.setAttribute("aria-disabled", "true");
                     cell.style.pointerEvents = "none";
                 });
                 return;
@@ -104,11 +106,15 @@ document.addEventListener("DOMContentLoaded", function () {
                     "¡Es un empate, puedes empezar una nueva partida!";
                 winsInfos.style.transform = "translateX(0%)";
                 winsInfos.style.opacity = 1;
+                turnInfos.textContent = "";
+                turnInfos.style.transform = "translateX(200%)";
+                turnInfos.style.opacity = 0;
                 gameActive = false;
                 cells.forEach(cell => {
-                    cell.disabled = true;
+                    if (cell.getAttribute("aria-disabled") === "true") return;
+                    cell.setAttribute("aria-disabled", "true");
                     cell.style.pointerEvents = "none";
-                    cell.setAttribute("aria-label", "Casilla deshabilitada tras un empate.");
+                    cell.setAttribute("aria-label", "Celda deshabilitada tras un empate.");
                 });
                 return;
             }
@@ -121,7 +127,7 @@ document.addEventListener("DOMContentLoaded", function () {
     btnChoice.addEventListener("click", () => {
         gameActive = true;
         currentPlayer = Math.random() < 0.5 ? "X" : "O";
-        resultText.textContent = `El sorteo decidió que el jugador ${currentPlayer} empezara`;
+        resultText.textContent = `El sorteo decidió que el jugador ${currentPlayer} empiece.`;
         resultText.style.transform = "translateX(0%)";
         resultText.style.opacity = 1;
         btnChoice.disabled = true;

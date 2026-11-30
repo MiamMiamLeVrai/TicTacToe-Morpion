@@ -35,6 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
             cell.textContent = "";
             cell.disabled = false;
             cell.style.pointerEvents = "auto";
+            cell.removeAttribute("aria-disabled");
             cell.setAttribute("aria-label", "Empty cell, row " + (Math.floor(cell.getAttribute("data-cell") / 3) + 1) + ", column " + (cell.getAttribute("data-cell") % 3 + 1));
         });
     }
@@ -60,21 +61,18 @@ document.addEventListener("DOMContentLoaded", function () {
     cells.forEach((cell) => {
         cell.addEventListener("click", () => {
             const index = Number(cell.getAttribute("data-cell"));
+            if (cell.getAttribute("aria-disabled") === "true") return;
             if (!gameActive) {
                 resultText.style.transform = "translateX(0%)";
                 resultText.style.opacity = 1;
                 resultText.textContent = "Wait, are you clicking the box instead of \"Random draw\"? \ud83e\udd28";
                 return;
             }
-            if (board[index] !== "") {
-                cell.setAttribute("aria-label", `This space is taken by the player ${board[index]}.`);
-                return;
-            }
 
             board[index] = currentPlayer;
             cell.textContent = currentPlayer;
             cell.setAttribute("aria-label", `This square has just been taken by the player ${currentPlayer}.`);
-            cell.disabled = true;
+            cell.setAttribute("aria-disabled", "true");
             cell.style.pointerEvents = "none";
             restartBtn.style.pointerEvents = "auto";
             restartBtn.disabled = false;
@@ -91,9 +89,13 @@ document.addEventListener("DOMContentLoaded", function () {
                 winsInfos.textContent = `Player ${winner} won \ud83c\udfc6 \ud83c\udf89! A rematch?`;
                 winsInfos.style.transform = "translateX(0%)";
                 winsInfos.style.opacity = 1;
+                turnInfos.textContent = "";
+                turnInfos.style.transform = "translateX(200%)";
+                turnInfos.style.opacity = 0;
                 gameActive = false;
                 cells.forEach(cell => {
-                    cell.disabled = true;
+                    if (cell.getAttribute("aria-disabled") === "true") return;
+                    cell.setAttribute("aria-disabled", "true");
                     cell.style.pointerEvents = "none";
                 }); 
                 return;
@@ -103,16 +105,20 @@ document.addEventListener("DOMContentLoaded", function () {
                 winsInfos.textContent = "Draw! \ud83d\ude35 Tough break, but you can restart a game!";
                 winsInfos.style.transform = "translateX(0%)";
                 winsInfos.style.opacity = 1;
+                turnInfos.textContent = "";
+                turnInfos.style.transform = "translateX(200%)";
+                turnInfos.style.opacity = 0;
                 gameActive = false;
                 cells.forEach(cell => {
-                    cell.disabled = true;
+                    if (cell.getAttribute("aria-disabled") === "true") return;
+                    cell.setAttribute("aria-disabled", "true");
                     cell.style.pointerEvents = "none";
                     cell.setAttribute("aria-label", "Boxes disabled after a draw.");
                 });
                 return;
             }
             currentPlayer = currentPlayer === "X" ? "O" : "X";
-            turnInfos.textContent = `Now it's the turn of player ${currentPlayer} to play.`;
+            turnInfos.textContent = `Player ${currentPlayer}, it's your turn.`;
             turnInfos.style.transform = "translateX(0%)";
             turnInfos.style.opacity = 1;
         });

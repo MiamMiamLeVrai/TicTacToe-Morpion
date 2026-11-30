@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es-ES">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
@@ -16,7 +16,7 @@
     <meta name="google-site-verification" content="_F7DWhtzfgylHbsyvVaQZ6ZclcI-buIk4YS_nCKpE4A">
     <meta name="language" content="es">
 
-    <meta property="og:title" content="Tres en Raya - Página Principal">
+    <meta property="og:title" content="Página principal del Tres en Raya">
     <meta property="og:description"
         content="Bienvenido a la página principal del famoso juego: Tres en Raya. Redescubre un clásico o prueba los diferentes modos de juego disponibles desde su lanzamiento, ¡en línea y gratis!">
     <meta property="og:type" content="website">
@@ -24,41 +24,44 @@
     <meta property="og:image" content="https://tictactoe-morpion.netlify.app/assets/img/png/Morpion-TicTacToe.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tres en Raya - Página Principal">
+    <meta name="twitter:title" content="Página principal del Tres en Raya">
     <meta name="twitter:description"
         content="Bienvenido a la página principal del famoso juego: Tres en Raya. Redescubre un clásico o prueba los diferentes modos de juego disponibles desde su lanzamiento, ¡en línea y gratis!">
     <meta name="twitter:image" content="https://tictactoe-morpion.netlify.app/assets/img/png/Morpion-TicTacToe.png">
     <meta name="twitter:url" content="https://tictactoe-morpion.netlify.app/homepage-es.html">
     <meta name="twitter:site" content="@Miammiam_am">
     <meta name="twitter:creator" content="@Miammiam_am">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
     <link rel="icon" sizes="32x32" href="assets/favicons/favicon-32x32.png" type="image/png">
     <link rel="icon" sizes="16x16" href="assets/favicons/favicon-16x16.png" type="image/png">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/json/site.webmanifest">
-    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.0">
-    <link rel="stylesheet" href="assets/css/homepage.css?v=3.4.0">
+    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.1">
+    <link rel="stylesheet" href="assets/css/homepage.css?v=3.4.1">
 
     <link rel="canonical" href="https://tictactoe-morpion.netlify.app/homepage-es.html">
-    <link rel="alternate" hreflang="en-US" href="https://tictactoe-morpion.netlify.app/homepage-en.html">
-    <link rel="alternate" hreflang="fr-FR" href="https://tictactoe-morpion.netlify.app/homepage-fr.html">
-    <link rel="alternate" hreflang="es-ES" href="https://tictactoe-morpion.netlify.app/homepage-es.html">
+    <link rel="alternate" hreflang="en" href="https://tictactoe-morpion.netlify.app/homepage-en.html">
+    <link rel="alternate" hreflang="fr" href="https://tictactoe-morpion.netlify.app/homepage-fr.html">
+    <link rel="alternate" hreflang="es" href="https://tictactoe-morpion.netlify.app/homepage-es.html">
     <link rel="alternate" hreflang="x-default" href="https://tictactoe-morpion.netlify.app/">
 
     <title>Página principal del Tres en Raya</title>
 </head>
 
 <body>
+    <a href="#startBody" id="startbodyMove" class="start-body-button">Contenido principal</a>
     <nav id="navbarMove" aria-label="Navegación principal">
         <div class="nav-logo">
             <img src="assets/img/png/Logo_Morpion.png" alt="Logo de Tres en Raya" width="80" height="80"
                 fetchpriority="high" decoding="async" class="logo-navbar"><span>Tres en Raya - Inicio</span>
         </div>
-        <button id="menuButton" class="menu-button" aria-label="Abrir el menú de navegación"
+        <button id="menuButton" class="menu-button" aria-controls="navMenu"
             aria-expanded="false">☰</button>
-        <ul>
+        <ul id="navMenu">
             <li>
                 <a href="download-es.html">Descarga</a>
             </li>
@@ -78,7 +81,6 @@
             height="410" decoding="async" fetchpriority="high">
         <h1>Tres en Raya - Página Principal</h1>
     </header>
-    <a href="#startBody" id="startbodyMove" class="start-body-button">Contenido principal</a>
     <div class="background" aria-hidden="true"></div>
     <main id="startBody">
         <section class="start-body">
@@ -87,8 +89,8 @@
                 ¿Y si te dijera que jugar al tres en raya en papel es cosa del pasado? Con esta página web,
                 te aseguro que abandonarás la versión en papel &#128064;. Solo necesitas
                 una pantalla, un lugar tranquilo, una conexión a internet sencilla, y listo. Se acabó
-                tener que sacar une hoja de papel, un lápiz o un bolígrafo para jugar, y luego, una vez
-                que la hoja esté llena con veinte casillas, tener que buscar un hueco. Y si no lo encuentras tienes
+                tener que sacar una hoja de papel, un lápiz o un bolígrafo para jugar, y luego, una vez
+                que la hoja esté llena con veinte celdas, tener que buscar un hueco. Y si no lo encuentras tienes
                 buscar otra hoja en blanco para garabatear y
                 empezar de nuevo, hasta que nunca se acabe&mldr; ¡Pobres árboles que tuvieron que soportar tantos trazos
                 de lápiz y bolígrafo! &#128532;
@@ -102,7 +104,8 @@
                 deben colocar los símbolos <i>(X y O)</i> en una cuadrícula. El primer jugador que alinee sus símbolos
                 idénticos gana la partida: un juego sencillo con una regla sencilla&mldr;
                 ¡¡¡KABOOM!!! &#129327;.
-                Además, esta base de datos permite varios modos: una versión clásica <i>(que corresponde al modo Jugador
+                Además, podemos imaginar varios modos de juego, como por ejemplo: una versión clásica <i>(que
+                    corresponde al modo Jugador
                     contra Jugador)</i>, un modo contra la IA, <b>un modo 5x5<i> (¡que POR FIN está
                         disponible!)</i></b>, etc. En resumen, un montón de ideas
                 que podrían surgir de la mente de un desarrollador web. Con todo esto, si dices que estás aburrido, no
@@ -115,9 +118,9 @@
                 ¡Aquí estamos! ¡Manos a la obra! &#128526; Justo debajo encontrarás un botón que te lleva al catálogo de
                 modos de juego disponibles, o puedes encontrarlo en la barra de navegación si estás en otra página. Y
                 todo esto directamente en tu navegador, sin necesidad de instalar
-                aplicaciones innecesarias o sospechosa, ¡créeme! &#128521;.
+                aplicaciones innecesarias o sospechosas, ¡créeme! &#128521;.
             </p>
-            <a href="choice-modes-es.html" role="button" aria-label="Elige tu modo de juego">Elige tu modo de juego</a>
+            <a href="choice-modes-es.html" aria-label="Elige tu modo de juego">Elige tu modo de juego</a>
         </section>
     </main>
 
@@ -199,10 +202,10 @@
         </section>
         <b>
             &copy; <span id="dateFooter"></span> - Simon HERIES (MiamMiamLeVrai) - Reservados todos
-            los derechos - Version 3.4.0
+            los derechos - Versión 3.4.1
         </b>
     </footer>
-    <script src="assets/javascript/animation.js?v=3.4.0" defer></script>
+    <script src="assets/javascript/animation.js?v=3.4.1" defer></script>
 </body>
 
 </html>

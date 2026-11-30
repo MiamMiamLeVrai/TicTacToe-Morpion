@@ -99,14 +99,12 @@ nav ul li a {
 nav ul li a:hover {
     background-color: var(--nav-links-color);
     color: var(--link-color);
-    transform: translate(-4px, -4px);
     box-shadow: var(--nav-links-box-shadow);
 }
 
 nav ul li a:active {
     outline: 3px solid var(--nav-links-color);
     box-shadow: var(--nav-links-box-shadow);
-    transform: translateX(4px);
 }
 
 .header-start-page {
@@ -216,6 +214,7 @@ main {
     cursor: pointer;
     aspect-ratio: 1;
     font-size: 6rem;
+    font-family: inherit;
     color: var(--text-color);
     transition: background-color 0.4s cubic-bezier(0.23, 1, 0.320, 1), border-color 0.4s cubic-bezier(0.23, 1, 0.320, 1);
 }
@@ -235,6 +234,15 @@ main {
     border-color: var(--nav-links-color);
 }
 
+.morpion-classic .grid .cell[aria-disabled="true"] {
+    background-color: var(--nav-links-color);
+    border-color: var(--text-color);
+}
+
+.morpion-classic .grid .cell[aria-disabled="true"]:empty {
+    background-color: var(--background-color);
+}
+
 aside {
     display: flex;
     flex-direction: column;
@@ -242,7 +250,8 @@ aside {
     align-items: flex-start;
 }
 
-.player-infos button:disabled::after, .player-choice button:disabled::after {
+.player-infos button:disabled::after, 
+.player-choice button:disabled::after {
     pointer-events: none;
     transform: none;
     transition: none;
@@ -278,13 +287,11 @@ aside {
     background-color: var(--button-text-color);
     color: var(--link-color);
     border-color: var(--link-color);
-    transform: translate(-10px, -10px);
     box-shadow: var(--button-box-shadow);
 }
 
 .player-choice button:active {
     box-shadow: var(--button-box-shadow);
-    transform: translate(-5px, -5px);
 }
 
 .player-choice p {
@@ -323,13 +330,11 @@ aside {
     background-color: var(--button-text-color);
     color: var(--link-color);
     border-color: var(--link-color);
-    transform: translate(-10px, -10px);
     box-shadow: var(--button-box-shadow);
 }
 
 .player-infos button:active {
     box-shadow: var(--button-box-shadow);
-    transform: translate(-5px, -5px);
 }
 
 footer {
@@ -359,14 +364,6 @@ footer .contact i {
     transition: transform 0.7s cubic-bezier(0.23, 1, 0.320, 1);
     margin: 8px 16px 8px 0;
     cursor: pointer;
-}
-
-footer .contact i:hover {
-    transform: scale(1.1);
-}
-
-footer .contact i:active {
-    transform: scale(0.95);
 }
 
 footer .contact a {
@@ -432,6 +429,48 @@ footer .credits span a:hover {
         transition: none !important;
         transform: none !important;
         scroll-behavior: auto !important;
+    }
+}
+
+@media (hover: hover) {
+    nav ul li a:hover {
+        transform: translate(-4px, -4px);
+    }
+
+    nav ul li a:active {
+        transform: translateX(4px);
+    }
+
+    .player-choice button:hover {
+        transform: translate(-10px, -10px);
+    }
+
+    .player-choice button:active {
+        transform: translate(-5px, -5px);
+    }
+
+    .player-infos button:hover {
+        transform: translate(-10px, -10px);
+    }
+
+    .player-infos button:active {
+        transform: translate(-5px, -5px);
+    }
+
+    nav ul li a:hover {
+        transform: translate(-4px, -4px);
+    }
+
+    nav ul li a:active {
+        transform: translateX(4px);
+    }
+
+    footer .contact i:hover {
+        transform: scale(1.1);
+    }
+
+    footer .contact i:active {
+        transform: scale(0.95);
     }
 }
 
@@ -564,7 +603,7 @@ footer .credits span a:hover {
         width: 65px;
     }
 
-    nnav ul li:nth-child(1) {
+    nav ul li:nth-child(1) {
         margin: 8px 0 0 0;
     }
 

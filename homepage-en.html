@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
@@ -31,34 +31,37 @@
     <meta name="twitter:url" content="https://tictactoe-morpion.netlify.app/homepage-en.html">
     <meta name="twitter:site" content="@Miammiam_am">
     <meta name="twitter:creator" content="@Miammiam_am">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/json/site.webmanifest">
-    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.0">
-    <link rel="stylesheet" href="assets/css/homepage.css?v=3.4.0">
+    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.1">
+    <link rel="stylesheet" href="assets/css/homepage.css?v=3.4.1">
 
     <link rel="canonical" href="https://tictactoe-morpion.netlify.app/homepage-en.html">
-    <link rel="alternate" hreflang="fr-FR" href="https://tictactoe-morpion.netlify.app/homepage-fr.html">
-    <link rel="alternate" hreflang="en-US" href="https://tictactoe-morpion.netlify.app/homepage-en.html">
-    <link rel="alternate" hreflang="es-ES" href="https://tictactoe-morpion.netlify.app/homepage-es.html">
+    <link rel="alternate" hreflang="fr" href="https://tictactoe-morpion.netlify.app/homepage-fr.html">
+    <link rel="alternate" hreflang="en" href="https://tictactoe-morpion.netlify.app/homepage-en.html">
+    <link rel="alternate" hreflang="es" href="https://tictactoe-morpion.netlify.app/homepage-es.html">
     <link rel="alternate" hreflang="x-default" href="https://tictactoe-morpion.netlify.app/">
 
     <title>Homepage of Tic-Tac-Toe</title>
 </head>
 
 <body>
+    <a href="#startBody" id="startbodyMove" class="start-body-button">Main content</a>
     <nav id="navbarMove" aria-label="Main navigation">
         <div class="nav-logo">
             <img src="assets/img/png/Logo_Morpion.png" alt="Tic-Tac-Toe Logo" width="80" height="80" decoding="async"
                 fetchpriority="high" class="logo-navbar">
             <span>Tic-Tac-Toe - Homepage</span>
         </div>
-        <button id="menuButton" class="menu-button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-        <ul>
+        <button id="menuButton" class="menu-button" aria-controls="navMenu" aria-expanded="false">☰</button>
+        <ul id="navMenu">
             <li>
                 <a href="download-en.html">Download</a>
             </li>
@@ -76,7 +79,6 @@
             height="410" decoding="async" fetchpriority="high">
         <h1>Tic-Tac-Toe - Homepage</h1>
     </header>
-    <a href="#startBody" id="startbodyMove" class="start-body-button">Main content</a>
     <div class="background" aria-hidden="true"></div>
     <main id="startBody">
         <section class="start-body">
@@ -101,8 +103,9 @@
                 the details, <b>ALL</b> game modes share the same rule: a maximum of two players must place the symbols
                 <i>(X and
                     O)</i> in a grid. The first player to align their identical symbols wins
-                the game: a simple game with simple rules&mldr; KABOOM!!! &#129327;. Furthermore, this database allows
-                for several modes: a classic version <i>(which corresponds to Player VS Player mode)</i>, a mode against
+                the game: a simple game with simple rules&mldr; KABOOM!!! &#129327;. Moreover, we can imagine several
+                game modes, such as: a classic version <i>(which corresponds to Player VS Player mode)</i>, a mode
+                against
                 an AI,
                 <b>a 5x5 mode <i> (which is FINALLY available)</i></b>, etc. In short, plenty of ideas that could spring
                 from the mind of a web developer's.
@@ -119,7 +122,7 @@
                 this is directly in your browser, no need to install any useless or dodgy applications, trust me
                 &#128521;!.
             </p>
-            <a href="choice-modes-en.html" role="button" aria-label="Choose your game mode">Choose your game mode</a>
+            <a href="choice-modes-en.html" aria-label="Choose your game mode">Choose your game mode</a>
         </section>
     </main>
 
@@ -169,7 +172,7 @@
                     For those who don't know the rules, or who want to discover the rules of the
                     new game modes available.
                 </dd>
-                <dt>Availables languages</dt>
+                <dt>Available languages</dt>
                 <dd>
                     For those who want to see languages other than French, English, or even Spanish&mldr;
                     in short, for the curious, actually.
@@ -194,10 +197,10 @@
         </section>
         <b>
             &copy; <span id="dateFooter"></span> - Simon HERIES (MiamMiamLeVrai) - All rights
-            reserved - Version 3.4.0
+            reserved - Version 3.4.1
         </b>
     </footer>
-    <script src="assets/javascript/animation.js?v=3.4.0" defer></script>
+    <script src="assets/javascript/animation.js?v=3.4.1" defer></script>
 </body>
 
 </html>

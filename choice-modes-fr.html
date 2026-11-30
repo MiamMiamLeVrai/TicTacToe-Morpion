@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fr-FR">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
@@ -31,35 +31,38 @@
     <meta name="twitter:url" content="https://tictactoe-morpion.netlify.app/choice-modes-fr.html">
     <meta name="twitter:site" content="@Miammiam_am">
     <meta name="twitter:creator" content="@Miammiam_am">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/json/site.webmanifest">
-    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.0">
-    <link rel="stylesheet" href="assets/css/choice-modes.css?v=3.4.0">
+    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.1">
+    <link rel="stylesheet" href="assets/css/choice-modes.css?v=3.4.1">
 
     <link rel="canonical" href="https://tictactoe-morpion.netlify.app/choice-modes-fr.html">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/choice-modes-en.html" hreflang="en-US">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/choice-modes-fr.html" hreflang="fr-FR">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/choice-modes-es.html" hreflang="es-ES">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/choice-modes-en.html" hreflang="en">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/choice-modes-fr.html" hreflang="fr">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/choice-modes-es.html" hreflang="es">
     <link rel="alternate" hreflang="x-default" href="https://tictactoe-morpion.netlify.app/">
 
     <title>Morpion - Modes de jeu</title>
 </head>
 
 <body>
+    <a href="#startBody" id="startbodyMove" class="start-body-button">Contenu principal</a>
     <nav id="navbarMove" aria-label="Navigation principale">
         <div class="nav-logo">
             <img src="assets/img/png/Logo_Morpion.png" alt="Logo du Morpion" width="80" height="80" decoding="async"
                 fetchpriority="high" class="logo-navbar">
             <span>Morpion - Modes de jeu</span>
         </div>
-        <button id="menuButton" class="menu-button" aria-label="Ouvre le menu de navigation"
+        <button id="menuButton" class="menu-button" aria-controls="navMenu"
             aria-expanded="false">☰</button>
-        <ul>
+        <ul id="navMenu">
             <li>
                 <a href="homepage-fr.html">Accueil</a>
             </li>
@@ -80,12 +83,11 @@
         <h1>Morpion - Modes de jeu</h1>
     </header>
     <div class="background" aria-hidden="true"></div>
-    <a href="#startBody" id="startbodyMove" class="start-body-button">Contenu principal</a>
     <main id="startBody">
         <section class="start-body">
             <h2>Choisissez votre mode de jeu</h2>
             <p>
-                Bon, vous avez lu les règles des modes de jeu qui vous intéressent et maintenant il est temps de passez
+                Bon, vous avez lu les règles des modes de jeu qui vous intéressent et maintenant il est temps de passer
                 à l'action ! &#129340;.
                 Juste en-dessous, les modes de jeu disponibles pour les différentes variantes de Morpion.
                 Si vous avez des doutes sur les modes de jeu qui ressemblent déjà à <i><sup>*</sup>Comment on joue déjà
@@ -101,8 +103,8 @@
             <article class="card-mode">
                 <h3>Morpion Classique</h3>
                 <p>Mode classique du Morpion : Joueur VS Joueur</p>
-                <a href="tictactoe-fr.html" aria-label="Jouer au Morpion Classique" role="button">Jouer maintenant !</a>
-                <a href="rules-fr.html#classic" aria-label="Revoir les règles du Morpion Classique" role="button">Revoir
+                <a href="tictactoe-fr.html" aria-label="Jouer au Morpion classique">Jouer maintenant !</a>
+                <a href="rules-fr.html#classic" aria-label="Revoir les règles du Morpion Classique">Revoir
                     les
                     règles</a>
             </article>
@@ -110,16 +112,16 @@
             <article class="card-mode">
                 <h3>Joueur VS IA</h3>
                 <p>Même principe que le Morpion classique mais contre une IA</p>
-                <a href="vsIA-fr.html" aria-label="Jouer au mode Joueur VS IA" role="button">Jouer maintenant !</a>
-                <a href="rules-fr.html#vsIA" aria-label="Revoir les règles du mode Joueur VS IA" role="button">Revoir
+                <a href="vsIA-fr.html" aria-label="Jouer contre l'IA">Jouer maintenant !</a>
+                <a href="rules-fr.html#vsIA" aria-label="Revoir les règles du mode Joueur VS IA">Revoir
                     les règles</a>
             </article>
 
             <article class="card-mode">
                 <h3>Morpion XL (5x5)</h3>
                 <p>Le nouveau mode 5x5 du Morpion : Joueur VS Joueur ou contre une IA</p>
-                <a href="5x5-fr.html" aria-label="Jouer au mode Morpion XL (5x5)" role="button">Jouer maintenant !</a>
-                <a href="rules-fr.html#5x5" aria-label="Revoir les règles du mode Morpion XL (5x5)" role="button">Revoir
+                <a href="5x5-fr.html" aria-label="Jouer au Morpion XL">Jouer maintenant !</a>
+                <a href="rules-fr.html#xl" aria-label="Revoir les règles du mode Morpion XL">Revoir
                     les règles</a>
             </article>
         </div>
@@ -147,13 +149,13 @@
         <section class="credits">
             <b>
                 &copy; <span id="dateFooter"></span> - Simon HERIES (MiamMiamLeVrai) - Tous droits
-                réservés - Version 3.4.0
+                réservés - Version 3.4.1
             </b>
             <span>Plus d'informations : <a href="homepage-fr.html#creditsList" aria-label="Crédits du site">Crédits du
                     site</a></span>
         </section>
     </footer>
-    <script src="assets/javascript/animation.js?v=3.4.0" defer></script>
+    <script src="assets/javascript/animation.js?v=3.4.1" defer></script>
 </body>
 
 </html>

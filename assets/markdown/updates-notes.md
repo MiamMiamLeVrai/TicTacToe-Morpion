@@ -2,18 +2,41 @@
 
 ## 🇫🇷 Notes de mise à jour
 
-### ⚙️ NOUVELLE VERSION : Version 3.4.0 : LES DIFFICULTÉS SONT ENFIN LÀ (pas partout en tout cas...) 🥳 (05/10/2026) !!!
-
-Vous avez bien vu et lu, une nouvelle version du projet Morpion est sortie ! Et elle apporte une nouvelle fonctionnalité qui normalement aurait du venir beaucoup plutôt que prévu, mais maintenant elle est disponible pour un mode en particulier. Il servira de test, puis viendra dans d'autres modes. Cette mise à jour vient aussi corriger d'énormes bugs présent depuis un certain temps, qui existe depuis plusieurs versions qui n'a pas été corrigé, et refait l'organisation du fichier de notes de mise à jour dans sa globalité. Mais du coup…
+### ⚙️ NOUVELLE VERSION : Version 3.4.1 : On corrige TOUS !!! (30/11/2026)
 
 #### C'est quoi les nouveautés ? 👀
 
-##### 🟢 La nouveauté de la mise à jour
+Aujourd'hui, il n'y aura pas de liste qui présente les différentes corrections, car elles sont nombreuses et peut être regroupées dans un seul et même point. __Cette mise à jour corrige tous les bugs présents dans le projet Morpion, et ceux depuis plusieurs versions.__ Que ce soit des bugs mineures ou majeures, elles sont toutes corrigées dans cette version. Aucune nouvelle fonctionnalité n'est ajoutée, mais elle est très importante pour assurer une expérience de jeu et de navigation plus fluide et sans problèmes. Pour la prochaine mise à jour, la liste fera son retour et la nouvelle mise à jour pourrait être une grande mise à jour 👀.
 
+__AMUSEZ-VOUS BIEN SUR LE MORPION !__
+
+---
+
+## 🇺🇸 Update Notes
+
+### ⚙️ NEW VERSION: Version 3.4.1: We fix ALL !!! (2026/11/30)
+
+#### What's new? 👀
+
+Today, there will be no list presenting the different fixes, as they are numerous and can be grouped into a single point. __This update fixes all the bugs present in the Tic-Tac-Toe project, and those from several versions.__ Whether they are minor or major bugs, they are all fixed in this version. No new features are added, but it is very important to ensure a smoother and trouble-free gaming and browsing experience. For the next update, the list will return and the new update could be a big update 👀.
+
+__HAVE FUN ON TIC-TAC-TOE!__
+
+---
+---
+
+---
+---
+
+🇫🇷 Notes de mise à jour
+⚙️ NOUVELLE VERSION : Version 3.4.0 : LES DIFFICULTÉS SONT ENFIN LÀ (pas partout en tout cas...) 🥳 (05/10/2026) !!!
+
+Vous avez bien vu et lu, une nouvelle version du projet Morpion est sortie ! Et elle apporte une nouvelle fonctionnalité qui normalement aurait du venir beaucoup plutôt que prévu, mais maintenant elle est disponible pour un mode en particulier. Il servira de test, puis viendra dans d'autres modes. Cette mise à jour vient aussi corriger d'énormes bugs présent depuis un certain temps, qui existe depuis plusieurs versions qui n'a pas été corrigé, et refait l'organisation du fichier de notes de mise à jour dans sa globalité. Mais du coup…
+
+C'est quoi les nouveautés ? 👀
+🟢 La nouveauté de la mise à jour
 __LE CHOIX DE LA DIFFICULTÉ__ est __ENFIN DISPONIBLE__ dans le projet Morpion 🥳 !!! Il viendra plus tard pour les autres modes dans une prochaine mise à jour. Vous aurez le choix entre trois difficultés : __FACILE__, __MOYEN__ et __IMPOSSIBLE__. Il est pour l'instant __disponible uniquement pour le mode JOUEUR VS IA__.
-
-##### 🔴 Les points majeurs
-
+🔴 Les points majeurs
 - Correction d'un bug dans le fichier `tictactoe.js` qui faisait que les symboles X, O des cases gagnantes dans la partie précédente s'affichaient dans la mauvaise couleur, au lieu de la couleur du texte, ce qui n'était pas cohérent avec le reste du design et manquait de contrôle visuel.
 - Correction d'un bug dans le fichier `vsIA.js` où les utilisateurs pouvaient cliquer autant de fois sur le bouton "Recommencer" dans un délai très court, ce qui pouvait entraîner des comportements inattendus au niveau de l'IA, notamment une logique des cases de la grille cassée.
 - Ajout d'un timer pour la partie contre l'IA, permettant de bloquer les clics de l'utilisateur pendant le tour de l'IA.
@@ -21,18 +44,14 @@ __LE CHOIX DE LA DIFFICULTÉ__ est __ENFIN DISPONIBLE__ dans le projet Morpion �
 - Correction de design des grilles dans `tictactoc.css`, `5x5.css` et `vsIA.css` : l'arrière-plan des grilles de jeu recouvraient et coloraient les cases et bordures où les symboles étaient placés. Et coloraient aussi les cases où les symboles ne sont pas placés quand les parties se terminent. Maintenant les grilles sont plus visuellement cohérentes et intuitives.
 - Ajout de choix de difficulté pour les parties contre l'IA dans `vsIA-*.html`, permettant de sélectionner un niveau de difficulté (facile, moyen, difficile) qui affecte la logique de l'IA.
 - Ajout du design pour l'affichage principale et les affichages mobiles des choix de difficulté pour les parties contre l'IA dans `vsIA.css`.
-
-##### 🟠 Les points mineurs
-
+🟠 Les points mineurs
 - Correction d'un bug dans le fichier `vsIA.js` où les clics de l'IA pouvaient être en double, enregistrés pour une prochaine partie, et que les joueurs pouvait joueur deux fois en un tour, ce qui amenait à des comportements inattendus de l'IA.
 - Amélioration de la sécurité du cache dans `netlify.toml` en remettant à niveau les fichiers CSS, les fichiers JS, etc.
 - Modification et remise à niveau de la CSP qui bloquait le chargement de fichiers externes et des fichiers recevant des modifications, notamment `site.webmanifest`, les fichiers CSS, les fichiers JS, etc.
 - Amélioration de la logique de l'IA `5x5_Player.js` qui faisait que l'IA ne réfléchissait pas correctement pour placer ses symboles sur la grille.
 - Amélioration de la logique de l'IA `IA_Player.js` qui faisait qu'elle était imbattable et prévisible dans toutes les situations, ce qui devenait frustrant pour les joueurs.
 - Correction du chemin dans `site.webmanifest` pour pointer vers les bons fichiers d'images pour les icônes de l'application.
-
-##### 🟡 Les points d'améliorations / finitions / détails
-
+🟡 Les points d'améliorations / finitions / détails
 - Nouveau agencement du markdown `updates-notes.md`. Maintenant les notes de mise à jour du projet sont classés dans quatre points de couleur (🟢, 🔴, 🟠, 🟡), respectivement : la nouveauté de la mise à jour, les points majeures (Les points majeurs), les points mineurs (les points mineurs) et les points d'améliorations (les points d'améliorations).
 - Correction de la syntaxe pour la barre de status des iPhones : `<meta name="mobile-web-app-status-bar-style" content="default">` -> `<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">`.
 - Correction de la syntaxe pour les aria-label pour la grille de jeu : `role="grid"` -> `role="group"`.
@@ -63,24 +82,13 @@ __LE CHOIX DE LA DIFFICULTÉ__ est __ENFIN DISPONIBLE__ dans le projet Morpion �
 - Simplification du fichier `robots.txt`.
 - Mise à jour de la version du projet 3.3.1 vers 3.4.0.
 
-__AMUSEZ-VOUS BIEN SUR LE MORPION !__
-
----
-
-## 🇺🇸 Release Notes
-
-### ⚙️ NEW VERSION: Version 3.4.0: THE DIFFICULTIES ARE FINALLY THERE (not everywhere anyway...) 🥳 (2026/05/10) !!!
-
+🇺🇸 Release Notes
+⚙️ NEW VERSION: Version 3.4.0: THE DIFFICULTIES ARE FINALLY THERE (not everywhere anyway...) 🥳 (2026/05/10) !!!
 You saw and read it, a new version of the Morpion project has been released! And it brings a new feature that normally should have come a lot rather than expected, but now it is available for a particular mode. It will serve as a test, then come in other modes. This update also corrects huge bugs that have been around for some time, which have existed in several versions since then, and reorganizes the entire release notes file. But then...
-
-#### What's new? 👀
-
-##### 🟢 The update's novelty
-
+What's new? 👀
+🟢 The update's novelty
 __THE CHOICE OF DIFFICULTY__ is __FINALLY AVAILABLE__ in the Tic-Tac-Toe project 🥳 !!! It will come later for the others modes in a future update.You will have to choose between three difficulty levels: __EASY__, __MEDIUM__, and __IMPOSSIBLE__. For now, it is only __available in the PLAYER VS AI.__
-
-##### 🔴 Majors points
-
+🔴 Majors points
 - Fixed a bug in the file `tictactoe.js` that made the winning symbols (X, O) display in the wrong color, instead of the text color, which was inconsistent with the rest of the design and lacked visual control.
 - Fixed a bug in the `vsIA.js` file where users could click the "Restart the game" button so many times within a very short timeframe, which could lead to unexpected AI behaviors including broken grid cell logic.
 - Added a timer for the game against AI, allowing you to block user clicks during the AI turn.
@@ -88,18 +96,14 @@ __THE CHOICE OF DIFFICULTY__ is __FINALLY AVAILABLE__ in the Tic-Tac-Toe project
 - Fixed the design of the grids in `tictactoc.css`, `5x5.css` and `vsIA.css`: the background of the game grids covered and colored the squares and borders where the symbols were placed. And also colored the boxes where the symbols are not placed when the games end. Now the grids are more visually coherent and intuitive.
 - Added difficulty choices for AI games in `vsIA-*. html`, allowing you to select a difficulty level (easy, medium, difficult) that affects the AI logic.
 - Added design for the main display and mobile displays of difficulty choices for AI games in `vsIA.css`.
-
-##### 🟠 Minor points
-
+🟠 Minor points
 - Fixed a bug in the `vsIA.js` file where AI clicks could be duplicated, saved for an upcoming game, and players could play twice in one round, leading to unexpected AI behaviors.
 - Improved cache security in `netlify.toml` by upgrading CSS files, JS files, etc.
 - Modification and upgrade of the CSP that blocked external files from loading and files receiving modifications, including `site.webmanifest`, CSS files, JS files, etc.
 - Improvement of the AI logic `5x5_Player.js` which caused the AI to not reflect correctly when placing its symbols on the grid.
 - Improved the AI logic `IA_Player.js` which made it unbeatable and predictable in all situations, making it frustrating for players.
 - Fixed the path in `site.webmanifest` to point to the correct image files for the app icons.
-
-##### 🟡 The improvement points / finishes / details
-
+🟡 The improvement points / finishes / details
 - New markdown layout `updates-notes.md`. Now the project's release notes are sorted into four color points (🟢, 🔴, 🟠, 🟡), respectively: the novelty of the update, the major points (The major points), the minor points (The minor points) and the improvement points (The improvement points).
 - Syntax fix for iPhone status bar: `<meta name="mobile-web-app-status-bar-style" content="default">` -> `<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">`.
 - Correction of the syntax for aria-label for the game grid: `role="grid"` -> `role="group"`.
@@ -130,14 +134,6 @@ __THE CHOICE OF DIFFICULTY__ is __FINALLY AVAILABLE__ in the Tic-Tac-Toe project
 - Simplification of the `.gitignore` file.
 - Simplification of the `robots.txt` file.
 - Update from project version 3.3.1 to 3.4.0.
-
-__HAVE FUN ON TIC-TAC-TOE!__
-
----
----
-
----
----
 
 🇫🇷 Notes de mise à jour
 ⚙️ NOUVELLE VERSION : Version 3.3.1 : Bugs mineures corrigés (18/08/2026)

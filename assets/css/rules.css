@@ -93,21 +93,18 @@ nav ul li a {
                 color 0.4s cubic-bezier(0.23, 1, 0.320, 1), 
                 transform 0.6s cubic-bezier(0.23, 1, 0.320, 1),
                 box-shadow 0.4s cubic-bezier(0.23, 1, 0.320, 1);
-    border-radius: 8px;
     cursor: pointer;
 }
 
 nav ul li a:hover {
     background-color: var(--nav-links-color);
     color: var(--link-color);
-    transform: translate(-4px, -4px);
     box-shadow: var(--nav-links-box-shadow);
 }
 
 nav ul li a:active {
     outline: 3px solid var(--nav-links-color);
     box-shadow: var(--nav-links-box-shadow);
-    transform: translateX(4px);
 }
 
 .header-start-page {
@@ -132,6 +129,8 @@ nav ul li a:active {
 
 .navpage-rules {
     display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     background-color: var(--link-color);
     padding: 10px;
     margin: 10px;
@@ -157,7 +156,6 @@ nav ul li a:active {
 .navpage-rules a:hover {
     background-color: var(--nav-links-color);
     color: var(--link-color);
-    transform: translate(2px, -5px);
     box-shadow: var(--nav-links-box-shadow);
 }
 
@@ -165,7 +163,6 @@ nav ul li a:active {
     background-color: var(--nav-links-color);
     color: var(--link-color);
     outline: 3px solid var(--nav-links-color);
-    transform: translateX(10px);
     box-shadow: var(--nav-links-box-shadow);
 }
 
@@ -213,13 +210,11 @@ main a:nth-child(5):hover {
     background-color: var(--button-border-color);
     color: var(--background-btn-color);
     border-color: var(--background-btn-color);
-    transform: translate(-10px, -10px);
     box-shadow: var(--button-box-shadow);
 }
 
 main a:nth-child(5):active {
     box-shadow: var(--button-box-shadow);
-    transform: translate(-5px, -5px);
 }
 
 .start-body,
@@ -240,6 +235,10 @@ main a:nth-child(5):active {
 .end-body p {
     font-size: clamp(1.2rem, 1.8vw, 2.1rem);
     margin: 0 0 25px 0;
+}
+
+.middle-body a {
+    text-decoration: underline
 }
 
 .illustrations {
@@ -289,14 +288,6 @@ footer .contact i {
     cursor: pointer;
 }
 
-footer .contact i:hover {
-    transform: scale(1.1);
-}
-
-footer .contact i:active {
-    transform: scale(0.95);
-}
-
 footer .contact a {
     display: inline-block;
     text-decoration: none;
@@ -338,6 +329,40 @@ footer .credits span a:hover {
         transition: none !important;
         scroll-behavior: auto !important;
         transform: none !important;
+    }
+}
+
+@media (hover: hover) {
+    main a:nth-child(5):hover {
+        transform: translate(-10px, -10px);
+    }
+
+    main a:nth-child(5):active {
+        transform: translate(-5px, -5px);
+    }
+
+    .navpage-rules a:hover {
+        transform: translate(2px, -5px);
+    }
+
+    .navpage-rules a:active {
+        transform: translateX(10px);
+    }
+
+    nav ul li a:hover {
+        transform: translate(-4px, -4px);
+    }
+
+    nav ul li a:active {
+        transform: translateX(4px);
+    }
+
+    footer .contact i:hover {
+        transform: scale(1.1);
+    }
+
+    footer .contact i:active {
+        transform: scale(0.95);
     }
 }
 

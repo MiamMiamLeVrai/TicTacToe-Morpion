@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Here is the most classic Tic-Tac-Toe you know. Without ads, without downloads, and available online, it's played ad-infinitely!">
+        content="Here is the most classic Tic-Tac-Toe you know. Without ads, without downloads, and available online, it's played endlessly playable!">
     <meta name="author" content="Simon HERIES (MiamMiamLeVrai)">
     <meta name="copyright" content="Copyright 2026 Simon HERIES (MiamMiamLeVrai)">
     <meta name="robots" content="index, follow">
@@ -18,7 +18,7 @@
 
     <meta property="og:title" content="Tic-Tac-Toe - Play online for free">
     <meta property="og:description"
-        content="Here is the most classic Tic-Tac-Toe you know. Without ads, without downloads, and available online, it's played ad-infinitely!">
+        content="Here is the most classic Tic-Tac-Toe you know. Without ads, without downloads, and available online, it's played endlessly playable!">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://tictactoe-morpion.netlify.app/tictactoe-en.html">
     <meta property="og:image" content="https://tictactoe-morpion.netlify.app/assets/img/png/Morpion-TicTacToe.png">
@@ -26,7 +26,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Tic-Tac-Toe - Play online for free">
     <meta name="twitter:description"
-        content="Here is the most classic Tic-Tac-Toe you know. Without ads, without downloads, and available online, it's played ad-infinitely!">
+        content="Here is the most classic Tic-Tac-Toe you know. Without ads, without downloads, and available online, it's played endlessly playable!">
     <meta name="twitter:image" content="https://tictactoe-morpion.netlify.app/assets/img/png/Morpion-TicTacToe.png">
     <meta name="twitter:url" content="https://tictactoe-morpion.netlify.app/tictactoe-en.html">
     <meta name="twitter:site" content="@Miammiam_am">
@@ -38,13 +38,13 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
     <link rel="shortcut icon" href="assets/favicons/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="assets/json/site.webmanifest">
-    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.0">
-    <link rel="stylesheet" href="assets/css/tictactoe.css?v=3.4.0">
+    <link rel="stylesheet" href="assets/css/variables.css?v=3.4.1">
+    <link rel="stylesheet" href="assets/css/tictactoe.css?v=3.4.1">
 
     <link rel="canonical" href="https://tictactoe-morpion.netlify.app/tictactoe-en.html">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/tictactoe-en.html" hreflang="en-US">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/tictactoe-fr.html" hreflang="fr-FR">
-    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/tictactoe-es.html" hreflang="es-ES">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/tictactoe-en.html" hreflang="en">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/tictactoe-fr.html" hreflang="fr">
+    <link rel="alternate" href="https://tictactoe-morpion.netlify.app/tictactoe-es.html" hreflang="es">
     <link rel="alternate" hreflang="x-default" href="https://tictactoe-morpion.netlify.app/">
 
     <title>Tic-Tac-Toe - Play online for free</title>
@@ -56,8 +56,8 @@
             <img src="assets/img/png/Logo_Morpion.png" alt="Tic-Tac-Toe Logo" width="80" height="80" decoding="async"
                 fetchpriority="high" class="logo-navbar"><span>Tic-Tac-Toe - Play!</span>
         </div>
-        <button id="menuButton" class="menu-button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
-        <ul>
+        <button id="menuButton" class="menu-button" aria-controls="navMenu" aria-expanded="false">☰</button>
+        <ul id="navMenu">
             <li>
                 <a href="homepage-en.html">Homepage</a>
             </li>
@@ -97,9 +97,7 @@
         <aside aria-labelledby="infos-title">
             <section class="player-choice">
                 <h2>Who will play first?</h2>
-                <button id="playerChoice" aria-label="Draw a random player to start the game">
-                    Random draw
-                </button>
+                <button id="playerChoice" aria-label="Random Draw">Random draw</button>
                 <p id="playerResult" role="status" aria-live="polite"></p>
             </section>
             <section class="player-infos">
@@ -133,13 +131,13 @@
         <section class="credits">
             <b>
                 &copy; <span id="dateFooter"></span> - Simon HERIES (MiamMiamLeVrai) - All rights reserved - Version
-                3.4.0
+                3.4.1
             </b>
-            <span>More informations : <a href="homepage-en.html#creditsList" aria-label="Credits">Credits</a></span>
+            <span>More information : <a href="homepage-en.html#creditsList" aria-label="Credits">Credits</a></span>
         </section>
     </footer>
-    <script src="assets/javascript/animation.js?v=3.4.0" defer></script>
-    <script src="assets/javascript/tictactoe-en.js?v=3.4.0" defer></script>
+    <script src="assets/javascript/animation.js?v=3.4.1" defer></script>
+    <script src="assets/javascript/tictactoe-en.js?v=3.4.1" defer></script>
 </body>
 
 </html>

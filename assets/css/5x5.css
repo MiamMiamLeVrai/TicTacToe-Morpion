@@ -99,14 +99,12 @@ nav ul li a {
 nav ul li a:hover {
     background-color: var(--nav-links-color);
     color: var(--link-color);
-    transform: translate(-4px, -4px);
     box-shadow: var(--nav-links-box-shadow);
 }
 
 nav ul li a:active {
     outline: 3px solid var(--nav-links-color);
     box-shadow: var(--nav-links-box-shadow);
-    transform: translateX(4px);
 }
 
 .header-start-page {
@@ -297,6 +295,7 @@ main {
     cursor: pointer;
     aspect-ratio: 1;
     font-size: 6rem;
+    font-family: inherit;
     color: var(--text-color);
     transition: background-color 0.4s cubic-bezier(0.23, 1, 0.320, 1), border-color 0.4s cubic-bezier(0.23, 1, 0.320, 1);
 }
@@ -314,7 +313,16 @@ main {
 .morpion-classic .grid .cell:focus {
     background-color: var(--selector-color);
     border-color: var(--nav-links-color);
-} 
+}
+
+.morpion-classic .grid .cell[aria-disabled="true"] {
+    background-color: var(--nav-links-color);
+    border-color: var(--text-color);
+}
+
+.morpion-classic .grid .cell[aria-disabled="true"]:empty {
+    background-color: var(--background-color);
+}
 
 aside {
     display: flex;
@@ -359,7 +367,7 @@ aside h2 {
                 box-shadow 0.6s cubic-bezier(0.23, 1, 0.320, 1);
 }
 
-.buttons button:disabled::after, .buttons button:disabled::after {
+.buttons button:disabled::after {
     pointer-events: none;
     transform: none;
     transition: none;
@@ -369,13 +377,11 @@ aside h2 {
     background-color: var(--button-text-color);
     color: var(--link-color);
     border-color: var(--link-color);
-    transform: translate(-10px, -10px);
     box-shadow: var(--button-box-shadow);
 }
 
 .buttons button:active {
     box-shadow: var(--button-box-shadow);
-    transform: translate(-5px, -5px);
 }
 
 .player-infos h2 {
@@ -415,14 +421,6 @@ footer .contact i {
     transition: transform 0.7s cubic-bezier(0.23, 1, 0.320, 1);
     margin: 8px 16px 8px 0;
     cursor: pointer;
-}
-
-footer .contact i:hover {
-    transform: scale(1.1);
-}
-
-footer .contact i:active {
-    transform: scale(0.95);
 }
 
 footer .contact a {
@@ -482,6 +480,32 @@ footer .credits span a:hover {
         transition: none !important;
         transform: none !important;
         scroll-behavior: auto !important;
+    }
+}
+
+@media (hover: hover) {
+    .buttons button:hover {
+        transform: translate(-10px, -10px);
+    }
+
+    .buttons button:active {
+        transform: translate(-5px, -5px);
+    }
+
+    nav ul li a:hover {
+        transform: translate(-4px, -4px);
+    }
+
+    nav ul li a:active {
+        transform: translateX(4px);
+    }
+
+    footer .contact i:hover {
+        transform: scale(1.1);
+    }
+
+    footer .contact i:active {
+        transform: scale(0.95);
     }
 }
 
@@ -546,8 +570,9 @@ footer .credits span a:hover {
 
     .morpion-classic .grid {
         margin: 0 auto;
-        width: 350px;
-        height: 350px;
+        width: min(350px, 100%);
+        height: auto;
+        aspect-ratio: 1;
     }
 
     .morpion-classic .grid .cell {
@@ -637,7 +662,7 @@ footer .credits span a:hover {
     }
 
     main {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         margin: 40px 25px;
         gap: 20px;
     }
